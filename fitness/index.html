@@ -1,0 +1,1789 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>健身記錄</title>
+<meta name="claude:search" content="照自己的課表一組一組記錄重訓的健身日誌。貼上文字課表後，每個動作並排顯示上週和本週的重量與次數，內建組間休息、熱身與撐秒數計時，另有進步比較、體重體脂追蹤和出門檢查清單。畫面上方是一支依星期上片的槓鈴。Workout log, gym tracker, strength training journal, rest timer.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+/* 數字字型：Barlow Condensed SemiBold，只取數字和幾個符號。Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)，SIL Open Font License 1.1 (https://openfontlicense.org) */
+@font-face{font-family:Num;font-weight:600;src:url(data:font/woff2;base64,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) format("woff2");unicode-range:U+25,U+2b,U+2d-3a,U+41-45,U+50,U+52,U+67,U+6b,U+7e,U+d7,U+2013,U+2192,U+2212}
+:root{color-scheme:light;--bg:#fff;--ink:#17181a;--mute:#5f6167;--line:#dcdad5;--soft:#f3f1ed;--up:#c8241a;--down:#1a7f38;--link:#1d56c4;--mark:#257de0;
+--floor:#1b1c1f;--red:#d0271d;--blue:#1d56c4;
+--sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;--num:Num,"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#121315;--ink:#f2f0ec;--mute:#a6a8ae;--line:#34363b;--soft:#1e2023;--up:#ff7a6e;--down:#57c67a;--link:#8db2ff;--mark:#4f9ff0;--floor:#1f2124}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#121315;--ink:#f2f0ec;--mute:#a6a8ae;--line:#34363b;--soft:#1e2023;--up:#ff7a6e;--down:#57c67a;--link:#8db2ff;--mark:#4f9ff0;--floor:#1f2124}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--sans);overflow:hidden;-webkit-text-size-adjust:100%}
+button,input,textarea,select{font:inherit;color:inherit}
+button{background:none;border:0;padding:0;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+h1,h2,h3,p,table{margin:0}
+:focus-visible{outline:3px solid #6ea2ff;outline-offset:2px}
+#app{height:100%;display:grid;grid-template-rows:minmax(0,1fr) auto}
+#scroll{background:linear-gradient(var(--floor) 50%,var(--bg) 50%);overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;outline:0}
+.wrap{max-width:792px;margin:0 auto;padding:0 16px}
+.btn{min-height:44px;padding:0 16px;border-radius:8px;border:1px solid var(--line);font-weight:600;display:inline-flex;align-items:center;justify-content:center;gap:6px;white-space:nowrap}
+.btn.red{background:var(--red);border-color:var(--red);color:#fff}
+.txt{min-height:44px;padding:0 4px;font-weight:600;color:var(--link)}
+.up{color:var(--up)}.down{color:var(--down)}.mute{color:var(--mute)}
+.n{font-family:var(--num);font-weight:600;font-variant-numeric:tabular-nums}
+
+/* 上方：橡膠地墊 */
+#band{color:#f2f0ec;background:var(--floor) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cg fill='%23fff' fill-opacity='.09'%3E%3Cpath d='M12 18l4-2 2 3-4 2zM58 44l3 1-1 3-4-1zM104 12l5 2-2 3-4-2zM143 58l3-2 2 3-3 2zM30 88l4 1-2 4-3-2zM84 100l3-2 3 2-3 3zM128 122l4 2-3 3-3-2zM18 138l3-1 1 3-3 2zM70 146l4-1 1 3-4 1z'/%3E%3C/g%3E%3Cg fill='%2385a8e8' fill-opacity='.17'%3E%3Cpath d='M40 14l3 2-2 2-3-1zM88 62l3 1-1 3-3-2zM120 84l4-1 1 3-4 1zM52 118l3 1-2 3-3-2zM148 148l3-2 1 3-3 1zM8 62l3-1 1 3-3 1z'/%3E%3C/g%3E%3C/svg%3E")}
+nav{display:flex;align-items:center;max-width:792px;margin:0 auto;padding:4px 6px 0}
+nav a{min-height:48px;padding:0 12px;display:grid;place-items:center;color:#b4b6bc;text-decoration:none;font-weight:600;position:relative}
+nav a[aria-current]{color:#fff}
+nav a[aria-current]::after{content:"";position:absolute;left:12px;right:12px;bottom:6px;height:3px;border-radius:2px;background:#fff}
+#sync:not([hidden]){display:flex;align-items:center}
+#sync{margin-left:auto;padding:0 10px;min-height:44px;font-size:14px;color:#ffd9a0;text-align:right;line-height:1.25}
+#sync.sync{color:#b4b6bc}
+
+/* 槓鈴＝選課表：每練完一天就多上一片 */
+.bell{overflow:hidden;padding:14px 10px 0 24px}
+.load{position:relative;display:flex;gap:4px;max-width:600px;margin:0 auto}
+.load::before{content:"";position:absolute;left:4px;right:0;top:61px;height:26px;border-radius:0 6px 6px 0;background:linear-gradient(#f1f2f4,#b4b7bd 38%,#73767d 82%,#4a4c51)}
+.shaft{position:absolute;right:100%;top:67px;width:100vw;height:14px;background:repeating-linear-gradient(115deg,rgba(0,0,0,.2) 0 1px,transparent 1px 3px),linear-gradient(#e4e6e9,#a4a7ad 40%,#585b61)}
+.ring{flex:none;width:12px;height:52px;margin-top:48px;position:relative;border-radius:4px;background:linear-gradient(#f5f6f8,#b0b3b9 35%,#676a70 80%,#424449)}
+.cap{flex:none;width:18px}
+.bare{height:176px}
+.plate{flex:1 1 0;max-width:92px;position:relative;color:#b9bbc1;padding-bottom:13px}
+.disc{position:relative;display:grid;place-items:center;height:148px}
+.disc>*{grid-area:1/1;width:100%;height:calc(148px*var(--s));display:grid;align-content:center;justify-items:center;border-radius:8px;font-weight:700;font-size:15px;line-height:1.3;overflow:hidden}
+.disc i{font-style:normal}
+.disc>:first-child{color:#c9cbd0;background:linear-gradient(rgba(255,255,255,.2),rgba(255,255,255,0) 20%,rgba(0,0,0,0) 60%,rgba(0,0,0,.4)),#303237;border:solid var(--c);border-width:0 4px}
+.disc>:last-child{color:var(--t);background:linear-gradient(rgba(255,255,255,.34),rgba(255,255,255,0) 22%,rgba(0,0,0,0) 58%,rgba(0,0,0,.34)),var(--c);clip-path:inset(calc(100% - var(--p)) 0 0 0);transition:clip-path .5s}
+.plate b{display:block;font-size:15px;line-height:30px;font-weight:600}
+.plate[aria-selected=true]{color:#fff}
+.plate[aria-selected=true] .disc>:first-child{box-shadow:0 0 0 2px var(--floor),0 0 0 4px #fff}
+.plate[aria-selected=true]::after{content:"";position:absolute;left:calc(50% - 10px);bottom:-1px;border:solid transparent;border-width:0 10px 10px;border-bottom-color:var(--bg)}
+
+#view{background:var(--bg);min-height:50%}
+
+/* 訓練 */
+.head{padding:18px 0 14px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;align-items:start}
+.head h1,.sec h1{font-size:34px;line-height:1.15;font-weight:800}
+.head p{grid-column:1/-1;color:var(--mute)}
+.head .eta{color:var(--ink)}
+.acts{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.blk{border-top:1px solid var(--line);padding:16px 0 18px}
+.blk h2{font-size:18px;line-height:1.4;display:flex;flex-wrap:wrap;gap:0 10px;align-items:baseline}
+.blk h2 small{font-size:14px;font-weight:400;color:var(--mute)}
+.warm ul{margin:6px 0 0;padding:0 0 0 1.2em;color:var(--mute)}
+.duo{position:relative;padding-left:18px}
+.duo::before{content:"";position:absolute;left:3px;top:18px;bottom:6px;width:8px;border:2px solid var(--mute);border-right:0;border-radius:5px 0 0 5px;opacity:.55}
+.ex{padding-top:6px}
+.blk>.ex:first-child{margin-top:-8px;padding-top:0}
+.nm{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 10px;width:100%;text-align:left;font-size:19px;line-height:1.4;font-weight:700;min-height:44px;align-content:center}
+.nm em{font-style:normal;color:var(--mute);font-weight:600}
+.nm .d{margin-left:auto;font-size:16px}
+.ex p{color:var(--mute);font-size:15px}
+.ex p.hint{font-weight:600}
+.ex p.up{color:var(--up)}.ex p.down{color:var(--down)}
+.swap{display:inline-flex;margin:4px 0 2px;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.swap button{min-height:40px;padding:0 12px;font-size:15px;font-weight:600;color:var(--mute)}
+.swap [aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.log{display:grid;grid-template-columns:36px 78px minmax(0,1fr);gap:4px 6px;align-items:start;margin-top:8px;font-size:14px}
+.log .lb{line-height:46px}
+.log .w{font-size:17px;line-height:1.15;text-align:left;overflow-wrap:anywhere}
+.log button.w{min-height:46px;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:5px;text-decoration-thickness:2px}
+.log .was{color:var(--mute);line-height:22px}
+.cells{display:flex;flex-wrap:wrap;gap:5px}
+.cells>*{flex:0 0 40px;height:46px;border-radius:7px;display:grid;place-items:center;text-align:center;font:600 24px/1 var(--num);font-variant-numeric:tabular-nums}
+.cells i{height:22px;font-size:19px;color:var(--mute)}
+.cells button{border:1px solid var(--line);color:var(--mute);background:var(--bg)}
+.cells button.ok{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.cells button.at{border:3px solid var(--red);color:var(--ink)}
+.cells button.add{border-style:dashed;font-size:20px}
+.foot{padding:18px 0 40px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px}
+
+/* 下方：計時與記錄 */
+#dock{background:var(--floor);color:#f4f2ee;padding:12px 16px 14px;transition:background-color .25s}
+#dock>div{width:100%;max-width:760px;margin:0 auto}
+#dock[hidden]{display:none}
+#dock .btn{border-color:rgba(255,255,255,.34);min-height:48px}
+#dock .btn.red{border-color:var(--red)}
+#dock .btn.lit{background:#fff;border-color:#fff;color:#17181a}
+#dock .txt{color:#fff;text-decoration:underline;text-decoration-color:rgba(255,255,255,.45);text-underline-offset:4px;font-weight:500}
+.who{display:flex;align-items:baseline;gap:0 10px;font-size:16px;margin-bottom:8px}
+.who b{font-size:17px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.who span{white-space:nowrap;color:#c9cbd0}
+.who button{margin-left:auto;white-space:nowrap;min-height:32px;color:#c9cbd0;text-decoration:underline;text-underline-offset:4px;font-size:15px}
+.ctl{display:grid;grid-template-columns:minmax(66px,.8fr) minmax(136px,1.4fr) minmax(76px,1fr);gap:8px}
+.ctl>*,.row>*{height:58px;border-radius:9px}
+.ctl .w small{display:block;font-size:14px;line-height:1.2}
+.ctl .w{border:1px solid rgba(255,255,255,.34);font-size:20px;line-height:1.05;padding:0 4px;overflow-wrap:anywhere}
+.step{display:grid;grid-template-columns:44px minmax(0,1fr) 44px;border:1px solid rgba(255,255,255,.34);overflow:hidden}
+.step button{font-size:26px;font-weight:500}
+.step .v{font:600 34px/1 var(--num);white-space:nowrap}
+.step small{font:500 14px/1 var(--sans);margin-left:2px;color:#c9cbd0}
+.go{background:var(--red);color:#fff;font-size:19px;font-weight:700}
+.row{display:flex;gap:8px;margin-top:8px}
+.row>*{flex:1 1 0}
+#dock.rest{background:var(--blue)}
+#dock.hold{background:#c2231a}
+.big{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;align-items:center}
+.clock{font:600 92px/.86 var(--num);letter-spacing:-.01em;font-variant-numeric:tabular-nums;white-space:nowrap}
+.clock small{font:600 20px/1 var(--sans);margin-left:6px;letter-spacing:0}
+.big .side{display:grid;gap:8px}
+.track{height:6px;border-radius:3px;background:rgba(255,255,255,.28);margin:12px 0 8px;overflow:hidden}
+.track i{display:block;height:100%;width:100%;background:#fff;transform-origin:0 0}
+.just{display:flex;align-items:center;gap:6px;margin-top:4px;flex-wrap:wrap}
+.just>span{margin-right:auto}
+.just .q{width:44px;height:44px;border-radius:8px;border:1px solid rgba(255,255,255,.45);font-size:22px}
+.just b{min-width:52px;text-align:center;font-size:17px}
+.sum{font-size:16px;margin-bottom:10px}
+.sum b{font-size:19px;display:block}
+.sum .up,#dock .sum .up{color:#ff9c92}.sum .down{color:#7fdc9c}
+
+/* 進步、體態、課表 */
+.hero{max-width:792px;margin:0 auto;padding:12px 16px 20px}
+.hero h1{font-size:32px;line-height:1.15;font-weight:800}
+.hero h1 .n{font-size:1.25em;line-height:.9}
+.hero p{color:#c9cbd0;margin-top:4px}
+.att{display:grid;grid-template-columns:34px repeat(12,minmax(0,1fr));gap:4px;margin-top:14px;font-size:14px;color:#c9cbd0;align-items:center;max-width:560px}
+.att i{height:20px;border-radius:4px;background:linear-gradient(to top,var(--c) var(--p),#34363b var(--p));display:grid;place-items:center;font:600 15px/1 var(--num);color:#17181a}
+.att span{white-space:nowrap}
+.hero .fig{font:600 84px/.9 var(--num);letter-spacing:-.01em}
+.fig small{font:600 22px/1 var(--sans);margin-left:6px;letter-spacing:0}
+#band .chart{margin:0;overflow:hidden}
+.sec{padding:20px 0 24px;border-top:1px solid var(--line)}
+.sec:first-child{border-top:0}
+.sec h2{font-size:22px;line-height:1.3;margin-bottom:4px}
+.sec h3{font-size:16px;margin-top:16px;color:var(--mute);font-weight:600}
+.seg{display:flex;overflow-x:auto;gap:4px;margin:12px 0;scrollbar-width:none}
+.seg button{flex:none;min-height:44px;padding:0 14px;border-radius:8px;font-weight:600;color:var(--mute);border:1px solid var(--line)}
+.seg [aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.list{list-style:none;margin:6px 0 0;padding:0}
+.list li{border-bottom:1px solid var(--line)}
+.list li>button,.list li>label{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 12px;align-items:center;width:100%;text-align:left;min-height:56px;padding:8px 0}
+.list b{font-weight:600}
+.list span{color:var(--mute);font-size:15px}
+.list .r{text-align:right;font-size:16px;white-space:nowrap}
+.list .up{color:var(--up);font-weight:600}.list .down{color:var(--down);font-weight:600}
+.list b{color:var(--ink)}
+.tr li>button{grid-template-columns:minmax(0,1fr) 84px 100px}.tr .r{white-space:normal;font-size:15px;line-height:1.3}
+.chart{position:relative;margin-top:8px}
+.chart svg{display:block;width:100%;touch-action:pan-y;border-radius:4px}
+.chart text{font:14px var(--sans);fill:var(--mute)}
+.chart .n{font:600 16px var(--num);fill:var(--mute)}
+.chart .e{font:600 20px var(--num);fill:var(--ink)}
+.tip{position:absolute;top:0;pointer-events:none;background:var(--ink);color:var(--bg);border-radius:6px;padding:4px 8px;font-size:14px;line-height:1.35;white-space:nowrap}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{padding:9px 10px 9px 0;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;color:var(--mute);font-size:14px;white-space:nowrap}
+td.n,th.r{text-align:right}
+td.n{font-size:18px;line-height:1.3}
+td:last-child,th:last-child{padding-right:0}
+tbody td{height:44px;vertical-align:middle}
+label.f{display:grid;gap:4px;font-weight:600;font-size:15px}
+.in{width:100%;min-height:46px;border:1px solid var(--line);border-radius:8px;padding:8px 12px;font-size:16px;background:var(--bg);color:var(--ink)}
+textarea.in{line-height:1.55;resize:vertical}
+.plan{height:52vh;min-height:300px;font-size:16px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(136px,1fr));gap:12px}
+.acts2{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.warn{margin:8px 0 0;padding-left:1.2em;color:var(--up);font-size:15px}
+.sw{display:flex;align-items:center;gap:12px;min-height:48px;font-weight:600}
+.sw input{width:22px;height:22px;accent-color:var(--red)}
+.note{background:var(--soft);border-radius:8px;padding:12px 14px;margin:12px 0;font-size:15px}
+.note .txt{min-height:36px}
+.empty{padding:28px 0;max-width:34em}
+.empty h1{font-size:30px;line-height:1.25;margin-bottom:8px}
+
+/* 從下方滑出的面板 */
+dialog{border:0;padding:0;background:var(--bg);color:var(--ink);width:min(100%,540px);max-width:none;max-height:92%;margin:auto auto 0;border-radius:16px 16px 0 0;overflow-y:auto}
+dialog::backdrop{background:rgba(0,0,0,.55)}
+.sh{padding:14px 16px 20px}
+.sh>header{display:flex;align-items:center;gap:12px;margin-bottom:6px}
+.sh>header h2{font-size:21px;line-height:1.3;margin-right:auto}
+.x{width:44px;height:44px;flex:none;border-radius:50%;background:var(--soft);font-size:20px;line-height:1}
+.show{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:6px 0 10px}
+.show output{font:600 60px/1 var(--num)}
+.show output small{font:600 20px/1 var(--sans);margin-left:6px;color:var(--mute)}
+.keys{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.keys button{height:54px;border-radius:9px;background:var(--soft);font:600 28px/1 var(--num)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}
+.chips button{min-height:44px;padding:0 12px;border:1px solid var(--line);border-radius:8px;font:600 18px/1 var(--num)}
+.chk{display:grid;grid-template-columns:repeat(auto-fill,minmax(138px,1fr));gap:8px;margin-top:10px}
+.chk button{min-height:50px;border:1px solid var(--line);border-radius:9px;font-weight:600;text-align:left;padding:0 14px}
+.chk [aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg);text-decoration:line-through}
+#toast{position:fixed;left:50%;bottom:0;transform:translate(-50%,-14px);z-index:9;background:#f4f2ee;color:#17181a;border-radius:10px;padding:4px 8px 4px 16px;display:flex;align-items:center;gap:8px;min-height:48px;width:max-content;max-width:calc(100% - 32px);box-shadow:0 0 0 1px rgba(0,0,0,.3),0 6px 20px rgba(0,0,0,.35);font-weight:600;font-size:15px}
+#toast:empty{display:none}
+#toast button{color:#1d56c4;font-weight:700;min-height:44px;padding:0 10px}
+@media(min-width:560px){.log{grid-template-columns:40px 92px minmax(0,1fr)}.cells>*{flex-basis:48px}.duo{padding-left:22px}.disc>*{font-size:16px}}
+@media(min-width:700px){dialog{margin:auto;border-radius:16px}}
+@media(min-width:940px){
+#app{grid-template:minmax(0,1fr)/minmax(0,1fr) 400px}
+#app.solo{grid-template-columns:minmax(0,1fr)}
+#dock{display:grid;align-content:center;padding:24px 28px;border-left:1px solid rgba(255,255,255,.14)}
+#dock.away .who #clock{font-size:150px;line-height:1;color:#fff}
+#dock .big{grid-template-columns:minmax(0,1fr);gap:20px}
+#dock .big .side{grid-template-columns:1fr 1fr}
+.clock{font-size:172px}
+.who{flex-wrap:wrap;margin-bottom:14px}.who b{font-size:26px;width:100%;white-space:normal}.who span{font-size:18px}
+.track{margin:24px 0 16px}.just{margin-top:16px}
+.ctl{grid-template-columns:minmax(0,1fr) minmax(0,1.6fr)}.ctl .go{grid-column:1/-1}
+.sum b{font-size:28px;line-height:1.3;margin-bottom:6px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div id="app" class="solo">
+  <div id="scroll">
+    <header id="band">
+      <nav aria-label="分頁"><a href="#train">訓練</a><a href="#trend">進步</a><a href="#body">體態</a><a href="#plan">課表</a><span id="sync" role="status" hidden></span></nav>
+      <div id="band-in"></div>
+    </header>
+    <main id="view"></main>
+  </div>
+  <section id="dock" aria-label="記錄與計時" hidden></section>
+</div>
+<dialog id="sheet"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script id="core">
+/* 純邏輯：不碰畫面、不碰儲存。test.mjs 會直接載入這一段來測。 */
+const Core = (() => {
+  // ---------- 日期（一律用裝置當地時間）----------
+  const pad = n => String(n).padStart(2, '0')
+  const ymd = (d = new Date()) => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`
+  const toDate = s => { const [y, m, d] = s.split('-').map(Number); return new Date(y, m - 1, d) }
+  const addDays = (s, n) => { const d = toDate(s); d.setDate(d.getDate() + n); return ymd(d) }
+  const monday = s => addDays(s, -((toDate(s).getDay() + 6) % 7))
+  const weekday = s => '週' + '日一二三四五六'[toDate(s).getDay()]
+  const md = s => `${+s.slice(5, 7)}/${+s.slice(8, 10)}`
+  const round = n => Math.round(n * 100) / 100
+
+  // ---------- 重量與紀錄文字：「40kg｜10/9/8」「輔助25｜6/6」「10kg*2｜12/12」「自重｜12」「45/40」----------
+  function parseW(t) {
+    t = (t || '').replace(/\s+/g, '')
+    let m
+    if (!t) return null
+    if (/^自重/.test(t)) return { k: 'bw' }
+    if ((m = t.match(/^輔助(\d+(?:\.\d+)?)/))) return { k: 'as', v: +m[1] }
+    if ((m = t.match(/^(\d+(?:\.\d+)?)(?:kg)?[*×xX]2(?:kg)?$/i))) return { k: 'x2', v: +m[1] }
+    if ((m = t.match(/^(\d+(?:\.\d+)?)(?:kg)?$/i))) return { k: 'kg', v: +m[1] }
+    return { k: 'txt', t }
+  }
+  const fmtW = w => !w ? '' : { bw: '自重', as: `輔助${w.v}`, x2: `${w.v}kg*2`, kg: `${w.v}kg`, txt: w.t }[w.k]
+
+  function parseRec(t) {
+    t = (t || '').trim()
+    if (!t) return null
+    const nums = s => s.split(/[/／]/).map(v => /^\s*[-–−]\s*$/.test(v) ? null : parseFloat(v)).filter(v => v === null || Number.isFinite(v))
+    const one = q => {
+      const p = q.split('｜').map(s => s.trim())
+      if (p.length > 1) return { w: fmtW(parseW(p[0])), s: nums(p[1]) }
+      if (/^[\d.]+(\s*[/／]\s*[\d.–−-]+)*$/.test(p[0])) return { w: '', s: nums(p[0]) }
+      return { w: fmtW(parseW(p[0])), s: [] }
+    }
+    const parts = t.split(/[、；;]/).filter(q => q.trim())
+    if (parts.length < 2 || !parts.every(q => /[｜/]/.test(q))) return one(t)
+    const e = { w: '', s: [], chg: {} }           // 中途換過重量：「40kg｜10/10、35kg｜11」
+    parts.map(one).forEach((r, i) => { if (i) e.chg[e.s.length] = r.w; else e.w = r.w; e.s.push(...r.s) })
+    return e
+  }
+
+  // 一筆紀錄 e = { n 動作, w 重量, s [每組次數或秒數], chg? {第幾組起: 改用的重量}, note? }
+  const wAt = (e, i) => {
+    let w = e.w || ''
+    for (const k of Object.keys(e.chg || {}).map(Number).sort((a, b) => a - b)) if (k <= i) w = e.chg[k]
+    return w
+  }
+  const has = e => !!e && Array.isArray(e.s) && e.s.some(v => v != null)
+  function fmtRec(e) {
+    if (!has(e)) return ''
+    const g = []
+    e.s.forEach((v, i) => {
+      const w = wAt(e, i), t = g[g.length - 1]
+      if (t && t.w === w) t.s.push(v)
+      else g.push({ w, s: [v] })
+    })
+    return g.map(t => (t.w ? t.w + '｜' : '') + t.s.map(v => v ?? '-').join('/')).join('、')
+  }
+
+  // ---------- 課表 ----------
+  const N = '(\\d+(?:\\.\\d+)?)', TO = '\\s*[–—~～-]\\s*'
+  const SPEC = new RegExp(`(\\d+)(?:${TO}(\\d+))?\\s*組?\\s*[×xX*]\\s*(?:(極限)|${N}(?:${TO}${N})?(\\+)?)\\s*(?:[（(]?(秒|下|步)[）)]?)?\\s*(?:[／/]\\s*(側|邊|方向))?`)
+  const EACH = /左右各\s*(\d+)\s*下/
+  const SECS = new RegExp(`(\\d+)(?:${TO}(\\d+))?\\s*秒\\s*(?:[／/]\\s*(側|邊))?`)
+  const SETS = new RegExp(`^\\s*(\\d+)(?:${TO}(\\d+))?\\s*組?\\s*$`)
+  const EMOJI = /^(?:\p{Extended_Pictographic}|\p{Emoji_Modifier}|\uFE0F|\u200D)+\s*/u
+  const REC = /^(上週|上次|本週|這週|本次)\s*[：:]\s*(.*)$/
+  const CODE = /^([A-Za-z]\d{1,2})[.、:：]?\s+(.+)$/
+  const NO = /^([①-⑳])\s*(.+)$|^(\d{1,2})[.、)]\s*(\D.*)$/
+  const clean = s => s.replace(/\\([*_~`.+-])/g, '$1').replace(/[\u00a0\u3000\t ]+/g, ' ').replace(/\|/g, '｜').trim()
+
+  // 讀一段規格（以 ｜ 切開），看得懂的寫進 x，其餘變成備註
+  function readSpec(x, s) {
+    let m
+    if ((m = s.match(/RPE\s*([\d.]+(?:\s*[–—~～-]\s*[\d.]+)?)/i))) {
+      x.rpe = m[1].replace(/\s+/g, '').replace(/[—~～-]/g, '–')
+      s = s.replace(m[0], ' ')
+    }
+    if ((m = s.match(/休息\s*(\d+)\s*(秒|分鐘|分)?/))) {
+      x.rest = +m[1] * (m[2] && m[2][0] === '分' ? 60 : 1)
+      s = s.replace(m[0], ' ')
+    }
+    if (!x.sets && (m = s.match(SPEC))) {
+      x.sets = [+m[1], +(m[2] || m[1])]
+      if (m[3]) x.max = true
+      else x.reps = [+m[4], +(m[5] || m[4])]
+      if (m[6]) x.plus = '+'
+      if (m[7] === '秒') x.unit = 's'
+      if (m[8]) x.per = m[8] === '方向' ? '方向' : '側'
+      s = s.replace(m[0], ' ')
+    } else if (!x.reps && (m = s.match(EACH))) {
+      x.reps = [+m[1], +m[1]]
+      x.per = '側'
+      s = s.replace(m[0], ' ')
+    } else if (!x.sets && (m = s.match(SETS))) {
+      x.sets = [+m[1], +(m[2] || m[1])]
+      s = ''
+    }
+    if (/^\s*側/.test(s)) { x.per = '側'; s = s.replace('側', ' ') }
+    s = s.replace(/[（(]([^（()）]*)[）)]/g, (_, t) => {
+      if (/^秒數?$/.test(t)) x.unit = 's'
+      else if (t.trim()) x.notes.push(t.trim())
+      return ' '
+    })
+    s = s.replace(/單獨做/, ' ').replace(/\s+/g, ' ').trim()
+    if (s) x.notes.push(s)
+  }
+
+  function readEx(text, code) {
+    const x = { n: '', code: code || '', sets: null, reps: null, unit: 'r', max: false, per: '', rpe: '', rest: null, notes: [], base: {} }
+    const [first, ...rest] = text.split('｜')
+    let at = first.search(SPEC)
+    if (at < 0) at = first.search(EACH)
+    if (at < 0 && (at = first.search(SECS)) > 0) {   // 「小腿伸展 30 秒／側」：只有秒數，算一組
+      const m = first.match(SECS)
+      x.sets = [1, 1]; x.reps = [+m[1], +(m[2] || m[1])]; x.unit = 's'
+      if (m[3]) x.per = '側'
+      rest.unshift(first.slice(at + m[0].length))
+    } else if (at > 0) rest.unshift(first.slice(at))
+    x.n = (at > 0 ? first.slice(0, at) : first).replace(/[（(]([^（()）]*)[）)]/g, (_, t) => {
+      if (/^秒數?$/.test(t)) x.unit = 's'
+      else x.notes.push(t.trim())
+      return ' '
+    }).replace(/\s+/g, ' ').trim()
+    rest.filter(s => s.trim()).forEach(s => readSpec(x, s))
+    return x
+  }
+
+  function parsePlan(text) {
+    const src = (text || '').replace(/\r/g, '').split('\n'), S = src.map(clean)
+    const plan = { days: [], lines: [], warn: [] }
+    const rule = s => /^[━─—–=_-]{3,}$/.test(s.replace(/\s/g, ''))
+    const nextLine = i => { while (++i < S.length) if (S[i]) return S[i]; return '' }
+    const bareOf = s => s.replace(EMOJI, '').trim()
+    let d = null, b = null, x = null, warm = false
+
+    const addBlock = (no, title, kind) => { b = { no, title, sub: '', kind, rest: null, notes: [], slots: [] }; d.blocks.push(b); x = null; warm = false }
+    const addEx = (ex, i, alt) => {
+      const names = d.blocks.flatMap(q => q.slots.flatMap(t => t.map(e => e.n)))
+      if (names.includes(ex.n)) { let k = 2; while (names.includes(`${ex.n}（${k}）`)) k++; ex.n = `${ex.n}（${k}）` }
+      if (/單側|單腳|單手/.test(ex.n) || ex.notes.some(t => /先左/.test(t))) ex.per = ex.per || '側'
+      ex.end = i
+      if (alt && b.slots.length) b.slots[b.slots.length - 1].push(ex)
+      else b.slots.push([ex])
+      x = ex
+    }
+    const addLine = (body, code, i) => {   // 同一行可以寫「甲 3×8 or 乙 3×8」
+      const parts = body.split(/\s+(?:or|或)\s+/i).map(t => readEx(t, code))
+      const full = parts.find(p => p.sets)
+      parts.forEach((p, k) => {
+        if (!p.sets && full) Object.assign(p, { sets: full.sets, reps: full.reps, unit: full.unit, per: p.per || full.per })
+        addEx(p, i, k > 0)
+      })
+      x = b.slots[b.slots.length - 1][0]
+      if (parts.length > 1) x.end0 = i      // 二選一共用同一組「上週／本週」
+    }
+
+    const read = (s, i, L) => {
+      if (!s || rule(s)) return
+      const bare = bareOf(s), emoji = bare !== s
+      let m
+      const clock = s.match(/(\d{1,2}:\d{2}).*?(\d{1,2}:\d{2})/)
+      if (d && !d.blocks.length && (s.startsWith('⏰') || clock)) {
+        if (clock) { d.start = clock[1]; d.end = clock[2] }
+        return
+      }
+      // 新的一天
+      m = bare.match(/^(?:週|星期)([一二三四五六日天])\s*(?:$|[｜:： ]\s*(.*)$)/)
+      const home = !m && bare.match(/^(在家)\s*(?:$|[｜:： ]\s*(.*)$)/)
+      const other = !m && !home && emoji && bare.includes('｜') && /^⏰|^[━─—–=_-]{3,}/.test(nextLine(i)) && bare.match(/^([^｜]+)｜(.*)$/)
+      if (m || home || other) {
+        let key = m ? '週' + m[1].replace('天', '日') : (home || other)[1].trim()
+        while (plan.days.some(q => q.key === key)) key += '＋'
+        d = { key, title: ((m || home || other)[2] || '').trim() || key, emoji: emoji ? s.slice(0, s.length - bare.length).trim() : '', start: '', end: '', warm: null, blocks: [] }
+        plan.days.push(d); b = x = null; warm = false
+        return
+      }
+      if (!d) return
+      // 上週／本週
+      if ((m = s.match(REC))) {
+        if (!x) return
+        const k = /^上/.test(m[1]) ? 'last' : 'this', slot = b.slots[b.slots.length - 1]
+        const alt = slot.find(q => q !== x && m[2].startsWith(q.n))
+        if (alt) alt.base[k] = parseRec(m[2].slice(alt.n.length)); else x.base[k] = parseRec(m[2])
+        x.end = i
+        Object.assign(L, { rec: k, n: x.n, label: m[1], names: x.end0 === undefined ? [x.n] : slot.map(q => q.n) })
+        return
+      }
+      if (/^熱身/.test(bare)) {
+        const t = bare.match(/(\d+)\s*分/)
+        d.warm = { title: bare, min: t ? +t[1] : 5, items: [] }
+        b = x = null; warm = true
+        return
+      }
+      // 區塊：① …
+      if ((m = s.match(NO))) {
+        const no = m[1] || m[3], title = m[2] || m[4]
+        let group = false
+        for (let j = i + 1; j < S.length; j++) {
+          if (NO.test(S[j]) || (S[j] && bareOf(S[j]) !== S[j])) break
+          if (CODE.test(S[j])) { group = true; break }
+        }
+        const segs = title.split('｜')
+        if (group) {
+          const h = { notes: [] }
+          addBlock(no, '', /超級組|循環|super/i.test(title) ? 'super' : 'group')
+          segs.forEach((t, k) => {
+            const before = h.notes.length
+            const name = t.replace(/[（(]([^（()）]*)[）)]/g, (_, q) => { b.notes.push(q.trim()); return ' ' }).trim()
+            if (!k) { b.title = name; return }
+            readSpec(h, name)
+            if (h.notes.length > before) b.sub = h.notes.splice(before).join(' ')
+          })
+          b.rest = h.rest ?? null
+        } else {
+          addBlock(no, '', 'single')
+          addLine(title, '', i)
+        }
+        return
+      }
+      if (warm) { d.warm.items.push(s.replace(/^[・•·‧*-]\s*/, '')); return }
+      if (emoji) { addBlock('', bare, 'group'); return }     // 在家那天的「🧘 伸展」小標
+      if (!b) { if (/^[・•·‧*-]/.test(s) || CODE.test(s)) addBlock('', d.title, 'group'); else return }
+      if ((m = s.match(CODE)) && b.kind !== 'single') { addLine(m[2], m[1], i); return }
+      if (b.kind === 'group' && (m = s.match(/^[・•·‧*-]\s*(.+)$/))) { addLine(m[1], '', i); return }
+      const spec = t => SPEC.test(t) || EACH.test(t) || /RPE|休息\s*\d/.test(t) || SETS.test(t.split('｜')[0])
+      if (x && (m = s.match(/^(?:或|or\s)\s*(.+)$/i)) && (spec(nextLine(i)) || REC.test(nextLine(i)))) { addEx(readEx(m[1]), i, true); return }
+      if (!x) { b.notes.push(s); return }
+      x.end = i
+      if (spec(s)) s.split('｜').forEach(t => t.trim() && readSpec(x, t))
+      else x.notes.push(s)
+      if (/^距離/.test(s)) { x.unit = 'd'; x.ul = /格/.test(s) ? '格' : (s.match(/公分|公尺|cm|m/) || ['公分'])[0] }
+    }
+    S.forEach((s, i) => {
+      const L = { raw: src[i].trimEnd() }
+      plan.lines.push(L)
+      read(s, i, L)
+      L.day = d ? d.key : ''
+    })
+
+    plan.days.forEach(q => {
+      q.blocks = q.blocks.filter(k => k.slots.length)
+      if (!q.blocks.length) plan.warn.push(`${q.key}：沒有讀到任何動作`)
+      each(q, e => {
+        if (e.unit === 'd' && !e.sets) { e.sets = e.reps; e.reps = null }     // 記距離：每一下各記一個數字
+        if (!e.sets && !e.reps) plan.warn.push(`${q.key}「${e.n}」沒有寫組數，會沿用上次的組數`)
+      })
+    })
+    return plan
+  }
+  const each = (d, fn) => d.blocks.forEach((b, bi) => b.slots.forEach((t, si) => t.forEach((x, ai) => fn(x, b, bi, si, ai))))
+
+  const unitOf = x => x.unit === 's' ? '秒' : x.unit === 'd' ? x.ul || '格' : '下'
+
+  function target(x) {
+    const r = a => a[0] === a[1] ? `${a[0]}` : `${a[0]}–${a[1]}`
+    const out = [], u = unitOf(x), per = x.per ? `／${x.per}` : ''
+    if (x.unit === 'd') return x.sets ? `${r(x.sets)} 下${per}，記距離` : '記距離'
+    if (x.sets) out.push(`${r(x.sets)} 組`)
+    if (x.max) out.push('撐到極限' + per)
+    else if (x.reps) out.push(`${r(x.reps)}${x.plus || ''} ${u}${per}`)
+    else if (per) out.push('每側')
+    return out.join(' × ')
+  }
+
+  // ---------- 對照與判斷 ----------
+  // 上一次：同一天課表 → 課表裡原有的數字 → 其他天做過的同一動作（sessions 要由新到舊）
+  // 課表裡只寫一個數字（「20kg｜12」配 3 組）是「每組都 12」的意思，不是只做了一組
+  const whole = (x, r) => r.s.length === 1 && r.s[0] != null && x.sets && x.sets[0] > 1 ? { ...r, s: Array(x.sets[0]).fill(r.s[0]), each: true } : r
+  function lastOf(sessions, plan, key, n, cur) {
+    const old = sessions.filter(s => (!cur || s.id !== cur.id) && (!cur || s.date < cur.date || (s.date === cur.date && (s.startedAt || 0) < (cur.startedAt || Infinity))))
+    const pick = same => {
+      for (const s of old) {
+        if ((s.day === key) !== same) continue
+        const e = (s.ex || []).find(t => t.n === n)
+        if (has(e)) return { ...e, date: s.date, day: s.day, src: 'log' }
+      }
+    }
+    const base = same => {
+      for (const d of plan ? plan.days : []) {
+        if ((d.key === key) !== same) continue
+        let hit = null
+        each(d, x => { if (x.n === n && !hit) hit = has(x.base.this) ? { ...whole(x, x.base.this), age: 1 } : has(x.base.last) ? { ...whole(x, x.base.last), age: 2 } : null })
+        if (hit) return { ...hit, day: d.key, src: 'plan' }
+      }
+    }
+    const got = pick(true) || base(true) || pick(false) || base(false) || null
+    if (got && plan) plan.days.filter(d => d.key === key).forEach(d => each(d, x => { if (x.n === n && x.sets) got.cap = x.sets[1] }))
+    return got
+  }
+
+  // 「甲 或 乙」二選一：兩個都做過就輪替（選比較久沒做的），只做過一個就沿用
+  function choose(slot, lasts) {
+    const done = slot.map((x, i) => ({ i, l: lasts[i] })).filter(t => t.l)
+    if (slot.length < 2 || !done.length) return 0
+    const age = l => l.src === 'log' ? l.date : l.age === 1 ? '0001' : '0000'
+    return done.length < 2 ? done[0].i : done.sort((a, b) => age(a.l).localeCompare(age(b.l)))[0].i
+  }
+
+  function count(x, last, e) {
+    const lo = x.sets ? x.sets[0] : 1, hi = x.sets ? x.sets[1] : 20
+    let done = 0
+    if (e) (e.s || []).forEach((v, i) => { if (v != null) done = i + 1 })
+    return Math.max(lo, Math.min(last ? last.s.length : 0, hi), done, (e && e.more) || 0)
+  }
+
+  // 這天要做的每一組，依實際順序：超級組 A1→A2→休息→A1…；其他做完一個動作再換下一個
+  function steps(day, pick, cnt) {
+    const out = []
+    day.blocks.forEach((b, bi) => {
+      const xs = b.slots.map((t, si) => t[pick(bi, si)])
+      if (b.kind === 'super') {
+        const m = Math.max(...xs.map(cnt))
+        for (let r = 0; r < m; r++) {
+          const row = xs.filter(x => r < cnt(x))
+          row.forEach((x, k) => out.push({ x, b, bi, i: r, rest: k === row.length - 1 ? (x.rest ?? b.rest ?? 0) : 0 }))
+        }
+      } else xs.forEach(x => { for (let i = 0; i < cnt(x); i++) out.push({ x, b, bi, i, rest: x.rest ?? b.rest ?? 0 }) })
+    })
+    return out
+  }
+
+  // 估計剩下要多久（秒）：每下 3 秒（慢放 5 秒）、左右各做就加倍、換器材 30 秒
+  function estimate(list, val) {
+    let t = 0, bi = null
+    list.forEach((p, k) => {
+      const v = p.x.unit === 'd' ? 2 : val(p.x, p.i) || (p.x.reps ? (p.x.reps[0] + p.x.reps[1]) / 2 : 12)
+      t += v * (p.x.unit === 's' ? 1 : p.x.notes.some(n => /秒下降/.test(n)) ? 5 : 3) * (p.x.per === '側' ? 2 : 1)
+      if (k < list.length - 1) t += p.rest
+      if (bi !== null && bi !== p.bi) t += 30
+      bi = p.bi
+    })
+    return t
+  }
+
+  const sum = e => e.s.reduce((t, v) => t + (v || 0), 0)
+  function top(e) {   // 最重的一組；輔助器材取輔助最少的一組
+    const ws = e.s.map((v, i) => v == null ? null : parseW(wAt(e, i))).filter(Boolean)
+    if (!ws.length) return null
+    const vs = ws.filter(w => w.k === ws[0].k && w.v != null).map(w => w.v)
+    return { k: ws[0].k, v: !vs.length ? null : ws[0].k === 'as' ? Math.min(...vs) : Math.max(...vs) }
+  }
+  function diff(cur, last, u) {
+    const a = top(cur), b = top(last), rank = w => !w ? 1 : { as: 0, bw: 1, kg: 2, x2: 2 }[w.k] ?? 1
+    if (rank(a) !== rank(b)) return { dir: Math.sign(rank(a) - rank(b)), t: a ? `改 ${fmtW(a)}` : '改徒手' }
+    if (a && b && a.k === b.k && a.v !== b.v) {
+      const n = round(Math.abs(a.v - b.v)), as = a.k === 'as', up = as ? a.v < b.v : a.v > b.v
+      return { dir: up ? 1 : -1, t: as ? `${up ? '少' : '多'}輔助 ${n}kg` : `${up ? '+' : '−'}${n}kg` }
+    }
+    // 比總量。上次只寫「每組 12」就照這次的組數比；課表把組數改少了，多的那幾組不算退步
+    const k = cur.s.filter(v => v != null).length, old = last.each ? last.s[0] * k : sum({ s: last.s.slice(0, last.cap ? Math.max(last.cap, k) : undefined) })
+    const n = round(sum(cur) - old)
+    return { dir: Math.sign(n), t: n ? `${n > 0 ? '+' : '−'}${Math.abs(n)} ${u || '下'}` : '持平' }
+  }
+
+  // 上次整組都做到範圍上限 → 可以加重；有組做不到下限 → 先別加
+  function hint(x, last) {
+    if (!last || !x.sets || !x.reps || x.max) return null
+    const s = last.s.filter(v => v != null), w = parseW(last.w), u = unitOf(x)
+    if (s.length < x.sets[0]) return null
+    if (s.every(v => v >= x.reps[1])) {
+      const act = w && w.k === 'as' ? '減輔助' : w && (w.k === 'kg' || w.k === 'x2') ? '加重' : x.unit === 's' ? '撐更久' : s.length < x.sets[1] ? '加組數' : '加難度'
+      return { dir: 1, t: `上次每組都到 ${x.reps[1]} ${u}，可以${act}` }
+    }
+    const low = s.filter(v => v < x.reps[0]).length
+    if (low) return { dir: -1, t: `上次有 ${low} 組不到 ${x.reps[0]} ${u}，${w && w.k === 'as' ? '先加輔助' : '先別加重'}` }
+    return null
+  }
+
+  function ratio(day, pick, sess) {   // 完成度：以課表的最低組數計
+    let a = 0, b = 0
+    day.blocks.forEach((k, bi) => k.slots.forEach((t, si) => {
+      const x = t[pick(bi, si)], e = sess && (sess.ex || []).find(q => q.n === x.n), lo = x.sets ? x.sets[0] : 1
+      a += Math.min(lo, e ? e.s.filter(v => v != null).length : 0); b += lo
+    }))
+    return b ? a / b : 0
+  }
+
+  // 原樣輸出課表，只把有新紀錄的「上週：」「本週：」換成新數字。get(日, 動作名稱們) → null 或 { last, this }
+  function exportText(plan, get, only) {
+    const out = [], ends = {}, recs = new Set(plan.lines.filter(l => l.rec).flatMap(l => l.names.map(n => l.day + '|' + n)))
+    plan.days.forEach(d => each(d, x => { if (x.end != null && !recs.has(d.key + '|' + x.n)) (ends[x.end] = ends[x.end] || []).push([d.key, x.n]) }))
+    plan.lines.forEach((l, i) => {
+      if (only && l.day !== only) return
+      const v = l.rec && get(l.day, l.names)
+      out.push(v ? `${l.label}：${v[l.rec] || ''}` : l.raw)
+      ;(ends[i] || []).forEach(([k, n]) => { const q = get(k, [n]); if (q && q.this) out.push(`本週：${q.this}`) })
+    })
+    return out.join('\n').trim()
+  }
+
+  function table(sessions) {   // 貼到試算表用（以 Tab 分欄）
+    const m = Math.max(1, ...sessions.flatMap(s => (s.ex || []).map(e => (e.s || []).length)))
+    const rows = [['日期', '課表', '動作', '重量', ...Array.from({ length: m }, (_, i) => `第${i + 1}組`), '備註']]
+    ;[...sessions].sort((a, b) => a.date.localeCompare(b.date)).forEach(s => (s.ex || []).filter(has).forEach(e =>
+      rows.push([s.date, `${s.day} ${s.title || ''}`.trim(), e.n, [...new Set(e.s.map((v, i) => wAt(e, i)))].join('→'), ...Array.from({ length: m }, (_, i) => e.s[i] ?? ''), (e.note || '').replace(/\s+/g, ' ')])))
+    return rows.map(r => r.join('\t')).join('\n')
+  }
+
+  return { ymd, toDate, addDays, monday, weekday, md, round, parseW, fmtW, parseRec, fmtRec, wAt, has, parsePlan, each, unitOf, target, lastOf, choose, count, steps, estimate, sum, top, diff, hint, ratio, exportText, table }
+})()
+</script>
+<script>
+{
+// ---------- 儲存：先寫手機，再補傳雲端 ----------
+// 雲端是使用者自己的私人區 data/users/<id>/…；每次修改先存進待傳清單（out），斷線或重整都不會掉。
+const Store = (() => {
+  const PAGE = 400, SESS = 'log/sessions/'
+  const docs = new Map(), out = new Map(), bad = new Map(), subs = []
+  const heard = new Set(), down = new Set(), offs = {}, waits = {}     // 哪幾區讀到了、哪幾區連不上
+  let db = null, uid = '', base = '', mode = 'boot', err = '', dead = false, mem = false, go = false
+  let busy = false, back = 2000, again = 0, cacheT = 0, rev = 0, full = false, paged = false, edge = ''
+  const read = k => { try { return JSON.parse(localStorage.getItem(k)) } catch { return null } }
+  const write = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); return true } catch { return false } }
+  const key = k => `fit:${uid || 'local'}:${k}`
+  const emit = () => { rev++; subs.forEach(f => f()) }
+  const saveOut = () => { mem = !write(key('out'), [...out]) }         // mem：瀏覽器不給存，只剩記憶體
+  const saveCache = () => { clearTimeout(cacheT); cacheT = 0; write(key('cache'), [...docs]) }
+  const cacheSoon = () => { if (!cacheT) cacheT = setTimeout(saveCache, 400) }
+  const code = e => (e && e.code) || 'unavailable'
+  const gone = c => /revoked|not_granted|capability/.test(c)
+
+  function open(id) {
+    uid = id; docs.clear(); out.clear(); bad.clear()
+    for (const [p, d] of read(key('cache')) || []) docs.set(p, d)
+    for (const [p, o] of read(key('out')) || []) { out.set(p, o); if (o.d) docs.set(p, o.d); else docs.delete(p) }
+  }
+
+  // 把雲端送來的內容併進來；還沒上傳的修改以手機上的為準，除非別台裝置存得更晚
+  function take(pre, snap, whole) {
+    const seen = new Set(), old = snap.metadata.fromCache
+    let min = ''
+    snap.docs.forEach(s => {
+      const p = pre + s.id, d = s.data(), o = out.get(p), has = docs.get(p)
+      seen.add(p)
+      if (d.date && (!min || d.date < min)) min = d.date
+      if (old && has && (has.at || 0) > (d.at || 0)) return             // 送來的是舊備份
+      if (o) { if ((d.at || 0) <= o.at) return; out.delete(p); bad.delete(p); saveOut() }
+      docs.set(p, d)
+    })
+    if (!old) for (const [p, d] of [...docs]) {
+      const mine = pre ? p.startsWith(pre) : !p.includes('/')
+      if (mine && !seen.has(p) && !out.has(p) && (whole || d.date > min)) docs.delete(p)
+    }
+    cacheSoon()
+    return min
+  }
+  const PART = {
+    '': () => db.collection(base),
+    [SESS]: () => db.collection(base + '/log/sessions').orderBy('date', 'desc').limit(PAGE),
+    'log/body/': () => db.collection(base + '/log/body')
+  }
+  function listen(pre) {                          // 每一區只訂閱一次；被中斷才重訂
+    if (offs[pre]) offs[pre]()
+    offs[pre] = PART[pre]().onSnapshot(s => {
+      const part = pre === SESS && s.docs.length >= PAGE, min = take(pre, s, !part)
+      if (pre === SESS && !paged) { full = part; edge = min }
+      if (!s.metadata.fromCache) { heard.add(pre); down.delete(pre); waits[pre] = 0; ready() }
+      emit()
+    }, e => {
+      const c = code(e)
+      offs[pre] = null; down.add(pre)
+      if (gone(c)) dead = true
+      else if (c !== 'invalid_argument') {
+        waits[pre] = c === 'resource_exhausted' ? 60000 : Math.min((waits[pre] || 1000) * 2, 60000)
+        setTimeout(() => { if (!offs[pre] && !dead) listen(pre) }, waits[pre])
+      }
+      emit()
+    })
+  }
+  const ready = force => {                        // 先看過雲端版本再補傳，舊的才不會蓋掉別台裝置較新的
+    if (!go && (force || Object.keys(PART).every(p => heard.has(p)))) { go = true; flush() }
+  }
+
+  async function start() {
+    let done = false
+    const last = read('fit:uid'), cl = window.claude
+    const early = setTimeout(() => { if (!done && last) { open(last); mode = 'slow'; emit() } }, 2500)
+    let d = null, id = null
+    if (cl && cl.use) {
+      const [a, u] = await Promise.all(['db', 'user'].map(n => Promise.resolve(cl.use(n)).catch(() => null)))
+      d = a; id = u ? await Promise.resolve(u.id()).catch(() => null) : null
+    }
+    done = true; clearTimeout(early)
+    if (!d || !id) {                              // 這次連不上：用上次那個帳號的本機備份，沒有就只存這台
+      if (uid !== (last || 'local')) open(last || 'local')
+      mode = last ? 'off' : 'local'; saveOut(); emit()
+      return
+    }
+    const orphan = !last && read('fit:local:out')
+    if (uid !== id) open(id)
+    if (orphan) {                                 // 之前只存在這台的紀錄，補進帳號
+      orphan.forEach(([p, o]) => { if (o.d && !docs.has(p)) { out.set(p, o); docs.set(p, o.d) } })
+      write('fit:local:out', []); write('fit:local:cache', [])
+    }
+    saveOut(); write('fit:uid', id)
+    db = d; base = 'data/users/' + id; mode = 'cloud'
+    setTimeout(() => ready(true), 8000)
+    setTimeout(() => { Object.keys(PART).forEach(p => { if (!heard.has(p)) down.add(p) }); emit() }, 10000)
+    Object.keys(PART).forEach(listen); emit()
+  }
+
+  const timed = (p, ms) => new Promise((ok, no) => {
+    const t = setTimeout(() => no({ code: 'timeout' }), ms)
+    p.then(v => { clearTimeout(t); ok(v) }, e => { clearTimeout(t); no(e) })
+  })
+  async function flush() {                        // 一次只寫一筆，失敗就隔一陣子再試
+    clearTimeout(again)
+    if (busy || !db || dead || !go) return
+    const next = () => [...out].find(([p]) => !bad.has(p))
+    if (!next()) return
+    busy = true; emit()
+    let t
+    while ((t = next())) {
+      const [p, o] = t
+      try {
+        const ref = db.doc(base + '/' + p)
+        await timed(o.d ? ref.set(o.d) : ref.delete(), 15000)
+        if (out.get(p) === o) out.delete(p)
+        saveOut(); err = ''; back = 2000
+      } catch (e) {
+        err = code(e)
+        if (/invalid|transform|quota/.test(err)) { bad.set(p, err); continue }
+        if (gone(err)) dead = true
+        else { again = setTimeout(flush, back); back = Math.min(back * 2, 60000) }
+        break
+      }
+    }
+    busy = false; emit()
+  }
+
+  function change(p, d) {
+    const at = Date.now()
+    if (d) { d = { ...d, at }; docs.set(p, d) } else docs.delete(p)
+    out.set(p, { d: d || null, at }); bad.delete(p)
+    saveOut(); cacheSoon(); emit()
+    clearTimeout(again); again = setTimeout(flush, 500)
+  }
+  async function more() {                         // 比最近 400 次更早的，按了才讀
+    if (!db || !full || !edge) return
+    full = false
+    try {
+      const s = await timed(db.collection(base + '/log/sessions').where('date', '<=', edge).orderBy('date', 'desc').limit(PAGE).get(), 15000)
+      s.docs.forEach(x => { const p = SESS + x.id; if (!out.has(p)) docs.set(p, x.data()) })
+      paged = true; full = s.docs.length >= PAGE
+      if (s.docs.length) edge = s.docs[s.docs.length - 1].data().date
+      cacheSoon()
+    } catch { full = true }
+    emit()
+  }
+  function status() {
+    const n = out.size
+    if (mode === 'boot' || (mode === 'slow' && !n)) return ['sync', '連線中']
+    if (mode === 'local') return mem ? ['err', '關掉就會消失'] : ['local', '只存在這台裝置']
+    if (bad.size) return ['err', `${bad.size} 筆傳不上雲端`]
+    const cut = mode === 'off' || dead || err || !navigator.onLine
+    if (n && cut && mem) return ['err', `先別關掉，${n} 筆還沒存好`]
+    if (mode === 'off' || dead) return ['off', n ? `${n} 筆待上傳` : '沒連上雲端']
+    if (n && cut) return ['off', `離線，${n} 筆待上傳`]
+    if (n || busy) return ['sync', '同步中']
+    if (down.size) return ['off', '連不上雲端']
+    return heard.has('') ? ['ok', '已同步'] : ['sync', '連線中']
+  }
+  const kick = () => { if (!busy) { back = 2000; flush() } }
+  const knows = p => mode === 'local' || mode === 'off' || heard.has(p)
+  addEventListener('online', kick)
+  addEventListener('offline', emit)
+  addEventListener('pagehide', saveCache)
+  document.addEventListener('visibilitychange', () => { if (document.hidden) saveCache(); else kick() })
+
+  return {
+    start, status, more, on: f => subs.push(f), rev: () => rev, get: p => docs.get(p), full: () => full,
+    sure: () => knows(''), sureS: () => knows(SESS), linked: () => !!db,
+    list: pre => [...docs].filter(([p]) => p.startsWith(pre)).map(([p, d]) => ({ id: p.slice(pre.length), ...d })),
+    put: change, del: p => change(p, null),
+    retry() { bad.clear(); err = ''; dead = false; if (db) Object.keys(PART).forEach(p => { if (!offs[p]) listen(p) }); go = !!db; kick(); emit() }
+  }
+})()
+
+const C = Core
+const $ = (q, r = document) => r.querySelector(q)
+const now = () => Date.now()
+
+// 所有插進畫面的文字一律跳脫，只有 h`…` 產生的片段才當成標記
+class Raw { constructor(s) { this.s = s } }
+const esc = s => String(s).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`)
+const one = v => v == null || v === false || v === true ? '' : Array.isArray(v) ? v.map(one).join('') : v instanceof Raw ? v.s : esc(v)
+const h = (t, ...v) => new Raw(v.reduce((a, x, i) => a + one(x) + t[i + 1], t[0]))
+const paint = (el, v) => { el.innerHTML = one(v) }
+// 內容沒變就不動畫面，免得手指按到一半按鈕被換掉
+const show = (el, v) => { const t = one(v); if (el._h === t) return false; el._h = t; el.innerHTML = t; return true }
+
+const clock = s => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`
+const hm = ms => { const d = new Date(ms); return `${d.getHours()}:${String(d.getMinutes()).padStart(2, '0')}` }
+const dockW = w => { const p = C.parseW(w); return !p ? '重量' : p.k === 'as' ? h`<small>輔助</small>${p.v}` : uiW(w) }
+const uiW = w => { const p = C.parseW(w); return !p ? '' : p.k === 'x2' ? `${p.v}kg×2` : C.fmtW(p) }
+const isWk = k => /^週/.test(k)
+const same = (a, b) => JSON.stringify(a) === JSON.stringify(b)
+
+// ---------- 畫面狀態：重新整理或換版時還原；真正的紀錄都在 Store ----------
+let S = { tab: 'train', day: '', seen: '', sid: '', on: '', draft: null, cur: null, at: null, val: {}, pick: {}, warm: null, rest: null, hold: null, metric: 'weight', range: '', shown: 20 }
+const keepS = () => { try { sessionStorage.setItem('fit:ui', JSON.stringify(S)) } catch {} }
+
+// ---------- 讀資料 ----------
+let memo = {}
+const cached = (k, tag, fn) => { if (!memo[k] || memo[k].tag !== tag) memo[k] = { tag, v: fn() }; return memo[k].v }
+const planText = () => (Store.get('plan') || {}).text || ''
+const thePlan = () => cached('plan', planText(), () => C.parsePlan(planText()))
+const prefs = () => Store.get('prefs') || {}
+const setPrefs = o => { const { at, ...p } = prefs(); Store.put('prefs', { ...p, ...o }) }
+const sessions = () => cached('sess', Store.rev(), () => Store.list('log/sessions/').filter(s => s.date && Array.isArray(s.ex))
+  .sort((a, b) => b.date.localeCompare(a.date) || (b.startedAt || 0) - (a.startedAt || 0)))
+const bodies = () => cached('body', Store.rev(), () => Store.list('log/body/').filter(b => b.date).sort((a, b) => a.date.localeCompare(b.date)))
+
+const LIVE = 40 * 60000        // 超過 40 分鐘沒動作就當作已經收操
+const isLive = s => !!s && !s.manual && !s.endedAt && s.date === C.ymd() && now() - (s.lastAt || s.startedAt || 0) < LIVE
+function sessOf(key, plain) {
+  if (S.sid && !plain) { const s = sessions().find(t => t.id === S.sid); if (s && s.day === key) return s }
+  if (S.draft && S.draft.day === key) return S.draft
+  const t = C.ymd(), wk = C.monday(t)
+  return sessions().find(s => s.day === key && (isWk(key) ? C.monday(s.date) === wk : s.date === t)) || null
+}
+
+// 某一天課表目前的樣子：選了哪個動作、每個動作幾組、下一組是誰
+function ctx(key = S.day, plain) {
+  const plan = thePlan(), d = plan.days.find(t => t.key === key)
+  if (!d) return null
+  const s = sessOf(key, plain), all = sessions(), lm = new Map()
+  const last = n => { if (!lm.has(n)) lm.set(n, C.lastOf(all, plan, key, n, s)); return lm.get(n) }
+  const ent = n => s ? s.ex.find(e => e.n === n) : undefined
+  const pk = (b, t) => `${C.monday(s ? s.date : C.ymd())}|${key}|${b}|${t}`
+  const pick = (b, t) => {
+    const slot = d.blocks[b].slots[t]
+    if (slot.length < 2) return 0
+    if (S.pick[pk(b, t)] != null) return S.pick[pk(b, t)]
+    const used = slot.findIndex(x => C.has(ent(x.n)))
+    return used >= 0 ? used : C.choose(slot, slot.map(x => last(x.n)))
+  }
+  const cnt = x => C.count(x, last(x.n), ent(x.n))
+  const steps = C.steps(d, pick, cnt)
+  const done = p => { const e = ent(p.x.n); return !!e && e.s[p.i] != null }
+  const w = (x, i) => { const e = ent(x.n), l = last(x.n); return e ? C.wAt(e, i) : l ? C.wAt(l, i) : '' }
+  const val = (x, i) => {
+    const t = S.val[`${key}|${x.n}|${i}`]
+    if (t != null) return t
+    const e = ent(x.n), l = last(x.n), had = e ? e.s.slice(0, i).filter(v => v != null) : [], prev = had[had.length - 1]
+    if (prev != null && (!l || w(x, i) !== C.wAt(l, i))) return prev          // 換了重量，就參考今天前一組
+    if (l) { const v = l.s[i] ?? l.s.filter(q => q != null).pop(); if (v != null) return v }
+    return prev ?? (x.unit === 'd' ? 1 : x.reps ? x.reps[0] : x.unit === 's' ? 30 : 10)
+  }
+  // 下一組：使用者點的那一組 → 剛做完那組的後面 → 最前面還沒做的
+  const at = (n, i) => steps.findIndex(p => p.x.n === n && p.i === i)
+  let next = null
+  if (S.cur && S.cur.key === key) { const p = steps[at(S.cur.n, S.cur.i)]; if (p && !done(p)) next = p }
+  if (!next) {
+    let k = S.at && S.at.key === key ? at(S.at.n, S.at.i) : -1
+    if (k < 0) steps.forEach((p, i) => { if (done(p)) k = i })
+    next = steps.slice(k + 1).find(p => !done(p)) || steps.find(p => !done(p)) || null
+  }
+  return { key, d, s, last, ent, pick, pk, cnt, steps, done, w, val, next, n: steps.length, k: steps.filter(done).length }
+}
+const xOf = (c, n) => { let hit = null; if (c) C.each(c.d, x => { if (x.n === n) hit = x }); return hit }
+
+function modeOf(c) {
+  const s = c.s
+  if (S.sid && !s) return 'idle'
+  if (S.sid) return c.next ? 'set' : 'end'
+  if (S.on && S.on !== c.key) { if (isLive(sessOf(S.on, true))) return 'away'; S.on = '' }
+  if (S.on === c.key && s && !s.manual && !s.endedAt) {
+    if (S.hold) return 'hold'
+    if (S.warm) return 'warm'
+    if (S.rest && now() < S.rest.end) return 'rest'
+  }
+  if (!s || (s === S.draft && !s.manual && !isLive(s))) return 'idle'
+  if (s.manual) return c.next && !s.closed ? 'set' : 'end'
+  if (!isLive(s)) return 'end'
+  return c.next ? 'set' : 'done'
+}
+
+// ---------- 改資料 ----------
+const newId = p => p + now().toString(36) + Math.random().toString(36).slice(2, 6)
+function edit(key, fn) {            // 有任何一組才存檔；還沒開始的先放在 S.draft
+  const c = ctx(key), cur = c.s
+  const s = cur ? JSON.parse(JSON.stringify(cur)) : { id: newId('s'), date: C.ymd(), day: key, title: c.d.title, startedAt: now(), lastAt: now(), ex: [] }
+  fn(s)
+  const order = []; C.each(c.d, x => order.push(x.n))
+  s.ex.sort((a, b) => (order.indexOf(a.n) + 99) % 99 - (order.indexOf(b.n) + 99) % 99)
+  const { id, at, ...data } = s, path = 'log/sessions/' + id
+  if (s.ex.some(C.has)) { if (S.draft && S.draft.id === id) S.draft = null; Store.put(path, data) }
+  else { S.draft = s; if (Store.get(path)) { if (S.sid === id) S.sid = ''; Store.del(path) } render() }
+  return id
+}
+function entry(s, x, c) {           // 第一次記這個動作：重量先沿用上次
+  let e = s.ex.find(q => q.n === x.n)
+  if (!e) {
+    const l = c.last(x.n)
+    e = { n: x.n, w: l ? l.w : '', s: [] }
+    if (l && l.chg) e.chg = { ...l.chg }
+    if (x.unit !== 'r') e.u = C.unitOf(x)
+    s.ex.push(e)
+  }
+  return e
+}
+function setVal(key, x, i, v) {
+  const c = ctx(key)
+  edit(key, s => {
+    const e = entry(s, x, c)
+    while (e.s.length < i) e.s.push(null)
+    e.s[i] = v
+    while (e.s.length && e.s[e.s.length - 1] == null) e.s.pop()
+    if (!s.manual && !s.endedAt) s.lastAt = now()
+  })
+}
+function setW(key, x, i, w, whole) {
+  const c = ctx(key)
+  edit(key, s => {
+    const e = entry(s, x, c)
+    if (whole || !i || !C.has(e)) { e.w = w; delete e.chg; return }
+    e.chg = Object.fromEntries(Object.entries(e.chg || {}).filter(([k]) => +k < i))
+    if (C.wAt(e, i) !== w) e.chg[i] = w
+  })
+}
+
+// ---------- 聲音、震動、螢幕常亮（裝置不支援就安靜略過）----------
+const Snd = (() => {
+  let ac = null, q = []
+  const wake = () => {
+    if (prefs().sound === false) return
+    try {
+      ac = ac || new (window.AudioContext || window.webkitAudioContext)()
+      if (navigator.audioSession) navigator.audioSession.type = 'transient'     // 不要打斷正在放的音樂
+      if (ac.state !== 'running') ac.resume().catch(() => {})
+    } catch {}
+  }
+  const stop = () => { q.forEach(o => { try { o.stop() } catch {} }); q = [] }
+  const free = () => { stop(); if (ac) ac.suspend().catch(() => {}) }
+  const plan = list => {      // [[時間 ms, 頻率, 長度秒]…]，按下按鈕時一次排好，計時中不靠畫面觸發
+    stop(); wake()
+    if (!ac || prefs().sound === false) return
+    try {
+      list.forEach(([t, f, d]) => {
+        const at = ac.currentTime + (t - now()) / 1000
+        if (at < ac.currentTime) return
+        const o = ac.createOscillator(), g = ac.createGain()
+        o.frequency.value = f
+        g.gain.setValueAtTime(0, at); g.gain.linearRampToValueAtTime(.35, at + .01); g.gain.exponentialRampToValueAtTime(.001, at + d)
+        o.connect(g).connect(ac.destination); o.start(at); o.stop(at + d + .02); q.push(o)
+      })
+    } catch {}
+  }
+  const toEnd = t => [[t - 3000, 660, .12], [t - 2000, 660, .12], [t - 1000, 660, .12], [t, 990, .55]]
+  return { stop, free, plan, toEnd }
+})()
+const buzz = p => { try { navigator.vibrate && navigator.vibrate(p) } catch {} }
+let lock = null
+const canLock = () => { const f = document.permissionsPolicy || document.featurePolicy; return !!navigator.wakeLock && !(f && f.allowsFeature && !f.allowsFeature('screen-wake-lock')) }
+async function awake() {              // 放在 claude.ai 裡時，螢幕常亮會被外層擋掉，只能靠手機自己的自動鎖定設定
+  if (!canLock()) return
+  try {
+    const want = S.on && !document.hidden && isLive(sessOf(S.on, true))
+    if (want && !lock) { lock = await navigator.wakeLock.request('screen'); lock.addEventListener('release', () => { lock = null }) }
+    if (!want && lock) { lock.release(); lock = null }
+  } catch { lock = null }
+}
+
+// ---------- 訓練畫面 ----------
+const PLATE = { 週一: ['#cb291f', 1], 週二: ['#2059c9', 1], 週三: ['#efb60d', 1, 1], 週四: ['#1c8542', 1], 週五: ['#ece8df', .74, 1], 週六: ['#cb291f', .54], 週日: ['#2059c9', .54] }
+const plateOf = k => PLATE[k] || ['#c3c6cc', .5, 1]
+const dateOf = k => isWk(k) ? C.addDays(C.monday(C.ymd()), '一二三四五六日'.indexOf(k[1])) : C.ymd()
+
+function bandTrain() {
+  const plan = thePlan(), wd = C.weekday(C.ymd())
+  if (!plan.days.length) return h`<div class="bell" aria-hidden="true"><div class="load bare"><i class="shaft"></i><i class="ring"></i></div></div>`
+  return h`<div class="bell"><div class="load" role="tablist" aria-label="選擇課表"><i class="shaft"></i><i class="ring"></i>${plan.days.map(d => {
+    const [col, size, dark] = plateOf(d.key), c = ctx(d.key, d.key !== S.day), p = Math.round(C.ratio(d, c.pick, c.s) * 100)
+    const nm = [...(isWk(d.key) ? d.title : d.key)].slice(0, 5).map(t => h`<i>${t}</i>`)
+    return h`<button class="plate" role="tab" aria-selected="${String(d.key === S.day)}" data-a="day" data-k="${d.key}" aria-label="${d.key} ${d.title}，完成 ${p}%" style="--c:${col};--s:${size};--p:${p}%;--t:${dark ? '#17181a' : '#fff'}"><span class="disc"><span>${nm}</span><span aria-hidden="true">${nm}</span></span><b>${d.key === wd ? '今天' : isWk(d.key) ? d.key[1] : '家'}</b></button>`
+  })}<i class="cap"></i></div></div>`
+}
+
+function deadline(c) {        // 原訂收操時間；不是照表定時間開始的，就從開始起算同樣長度
+  const p = t => { const [a, b] = t.split(':').map(Number); const d = new Date(); d.setHours(a, b, 0, 0); return d.getTime() }
+  if (!c.d.start || !c.d.end) return 0
+  const a = p(c.d.start), b = p(c.d.end), st = c.s && c.s.startedAt || now()
+  return Math.abs(st - a) < 45 * 60000 ? b : st + b - a
+}
+const waiting = t => /off|err/.test(Store.status()[0]) ? h`<section class="empty"><p>連不上雲端，還沒讀到你的資料。連上後會自動出現。</p><div class="acts2"><button class="btn" id="retry" data-a="retry">再試一次</button></div></section>` : h`<p class="empty mute">${t}</p>`
+function etaText(c, m) {
+  const left = C.estimate(c.steps.filter(p => !c.done(p)), c.val)
+  const s = c.s
+  if (!s) return `${c.n} 組，${c.d.warm ? '連熱身' : ''}約 ${Math.round((left + (c.d.warm ? c.d.warm.min * 60 : 0)) / 60)} 分鐘`
+  const cnt = `${c.k}/${c.n} 組`
+  if (s.manual) return cnt
+  if (!isLive(s) || S.sid) return `${cnt}${spent(s)}`      // 已收操的，或在練別天時回頭看
+  const end = now() + left * 1000 + (S.rest ? Math.max(0, S.rest.end - now()) : 0) + (S.warm ? Math.max(0, S.warm.end - now()) : 0)
+  const over = Math.round((end - deadline(c)) / 60000), min = Math.round((now() - s.startedAt) / 60000)
+  return cnt + (min > 0 ? `・已練 ${min} 分鐘` : '') + (c.next ? `・預估 ${hm(end)} 收操${deadline(c) && over > 0 ? `，超過 ${over} 分鐘` : ''}` : '')
+}
+const spent = s => { const m = Math.round(((s.endedAt || s.lastAt || 0) - (s.startedAt || 0)) / 60000); return !s.manual && m > 0 ? `・${m} 分鐘` : '' }
+
+function viewTrain() {
+  const plan = thePlan()
+  if (!plan.days.length) return Store.sure() ? noPlan() : h`<div class="wrap">${waiting('讀取你的課表…')}</div>`
+  const c = ctx(), { d, s } = c, m = modeOf(c), gear = prefs().gear || [], got = gearDone().length
+  const date = s ? s.date : dateOf(c.key), dated = m !== 'idle' && (S.sid || (s && s.manual))
+  return h`<div class="wrap">
+  <header class="head"><h1>${d.title}</h1>${S.sid || /set|done|rest|hold/.test(m) ? h`<button class="btn" id="fin" data-a="finish">${S.sid ? '改好了' : s.manual ? '補完了' : '收操'}</button>` : ''}
+    <p>${C.weekday(date)} ${C.md(date)}${d.start && !dated ? `・${d.start}–${d.end}` : ''}</p><p class="eta" id="eta">${etaText(c, m)}</p>
+    ${dated ? h`<div class="acts"><label class="f">哪一天練的<input class="in" type="date" id="sdate" value="${s.date}" max="${C.ymd()}" data-c="sdate"></label></div>` : ''}
+    ${m === 'idle' && gear.length ? h`<div class="acts"><button class="btn" id="gear" data-a="gear">出門檢查 <span class="n">${got}/${gear.length}</span></button></div>` : ''}
+  </header>
+  ${d.warm && !c.k ? h`<section class="blk warm"><h2>${d.warm.title}</h2><ul>${d.warm.items.map(t => h`<li>${t}</li>`)}</ul></section>` : ''}
+  ${d.blocks.map((b, bi) => block(c, b, bi, m))}
+  <div class="foot">${c.k ? h`<button class="btn" id="cpd" data-a="copyday">複製這天的紀錄</button>` : ''}${s && c.k && !S.sid ? h`<button class="btn" id="opn" data-a="sess" data-id="${s.id}">這次的明細</button>` : ''}</div></div>`
+}
+const rests = v => v ? `休息 ${v % 60 && v > 90 ? v + ' 秒' : v >= 120 ? v / 60 + ' 分鐘' : v + ' 秒'}` : ''
+
+function block(c, b, bi, m) {
+  const xs = b.slots.map((t, si) => [t[c.pick(bi, si)], t, si])
+  if (b.kind === 'single') return h`<section class="blk">${xs.map(([x, t, si]) => exer(c, b, bi, x, t, si, m, b.no))}</section>`
+  const sub = [b.sub, b.kind === 'super' && b.rest ? `做完一輪${rests(b.rest)}` : rests(b.rest), ...b.notes].filter(Boolean).join('，')
+  return h`<section class="blk"><h2>${b.no ? b.no + ' ' : ''}${b.title}${sub ? h` <small>${sub}</small>` : ''}</h2><div class="${b.kind === 'super' ? 'duo' : ''}">${xs.map(([x, t, si]) => exer(c, b, bi, x, t, si, m, x.code))}</div></section>`
+}
+function lastLabel(c, l) {
+  if (l.src === 'plan') return l.day === c.key ? '上次' : l.day
+  const ref = c.s ? c.s.date : C.ymd()
+  if (l.day !== c.key) return l.day
+  return isWk(c.key) && C.monday(l.date) === C.addDays(C.monday(ref), -7) ? '上週' : C.md(l.date)
+}
+function exer(c, b, bi, x, slot, si, m, tag) {
+  const e = c.ent(x.n), l = c.last(x.n), n = c.cnt(x), has = C.has(e), nx = c.next && c.next.x === x && m !== 'idle' && m !== 'end' && m !== 'away' ? c.next.i : -1
+  const all = has && Array.from({ length: n }, (_, i) => e.s[i]).every(v => v != null), over = m === 'end' || m === 'away' && c.s && c.s.endedAt
+  const df = has && l && (all || over) ? C.diff(e, l, C.unitOf(x)) : null, ht = !has && C.hint(x, l)
+  const info = [C.target(x), x.rpe && `RPE ${x.rpe}`, b.kind !== 'super' && rests(x.rest)].filter(Boolean).join('・')
+  const ws = v => [...new Set(v)].filter(Boolean).map(uiW).join('→')
+  const wNow = has ? ws([...e.s.map((_, i) => C.wAt(e, i)), ...(nx >= 0 ? [c.w(x, nx)] : [])]) : uiW(c.w(x, 0))
+  return h`<article class="ex${nx >= 0 ? ' now' : ''}">
+  <button class="nm" data-a="ex" data-n="${x.n}">${tag ? h`<em>${tag}</em>` : ''}<span>${x.n}</span>${df ? h`<span class="d ${df.dir > 0 ? 'up' : df.dir < 0 ? 'down' : 'mute'}">${df.dir > 0 ? '▲ ' : df.dir < 0 ? '▼ ' : ''}${df.t}</span>` : ''}</button>
+  ${slot.length > 1 ? h`<div class="swap" role="group" aria-label="二選一">${slot.map((t, k) => h`<button data-a="alt" data-b="${bi}" data-t="${si}" data-k="${k}" aria-pressed="${String(t === x)}">${t.n}</button>`)}</div>` : ''}
+  <p>${info}</p>${x.notes.length ? h`<p>${x.notes.join('；')}</p>` : ''}${e && e.note ? h`<p>備註：${e.note}</p>` : ''}
+  ${ht ? h`<p class="hint ${ht.dir > 0 ? 'up' : 'down'}">${ht.t}</p>` : ''}
+  <div class="log">${l ? h`<span class="was">${lastLabel(c, l)}</span><span class="was w n">${ws(l.s.map((_, i) => C.wAt(l, i))) || '—'}</span><span class="cells">${l.s.map(v => h`<i>${v ?? '–'}</i>`)}</span>` : ''}
+    <span class="lb">${S.sid ? '這次' : isWk(c.key) ? '本週' : '今天'}</span><button class="w n" data-a="w" data-n="${x.n}" data-i="${nx >= 0 ? nx : has ? Math.max(0, e.s.length - 1) : 0}" aria-label="${x.n} 重量，${wNow || '未設定'}">${wNow || (l ? '—' : '設重量')}</button>
+    <span class="cells">${Array.from({ length: n }, (_, i) => { const v = e && e.s[i]; return h`<button data-a="cell" data-n="${x.n}" data-i="${i}" class="${v != null ? 'ok' : i === nx ? 'at' : ''}" aria-label="${x.n} 第 ${i + 1} 組${v != null ? `，${v} ${C.unitOf(x)}` : '，還沒做'}">${v ?? c.val(x, i)}</button>` })}${all && m !== 'idle' && m !== 'away' ? h`<button class="add" data-a="more" data-n="${x.n}" aria-label="${x.n} 加一組">+</button>` : ''}</span></div></article>`
+}
+
+// ---------- 下方操作區 ----------
+function dock() {
+  const el = $('#dock'), c = thePlan().days.length ? ctx() : null
+  let m = c ? modeOf(c) : ''
+  if (S.tab !== 'train') m = S.on && c && isLive(sessOf(S.on, true)) ? 'away' : ''
+  el.hidden = !m; $('#app').classList.toggle('solo', !m)
+  el.className = m
+  if (!m) { show(el, ''); return }
+  show(el, h`<div>${DOCK[m](c)}</div>`)
+  tick(true)
+}
+const sets = (c, p) => `第 ${p.i + 1}／${c.cnt(p.x)} 組`
+const label = (c, p) => `${p.x.code ? p.x.code + ' ' : ''}${p.x.n}`
+const DOCK = {
+  idle(c) {
+    const d = dateOf(c.key), t = C.ymd(), other = isWk(c.key) && d !== t, w = c.d.warm
+    return h`${other ? h`<p class="who"><b>${d < t ? `${C.weekday(d)}的課表還沒有紀錄` : `${C.weekday(d)}的課表`}</b></p>` : ''}
+    <div class="row">${w ? h`<button class="go" id="wu" data-a="warm">${other ? '今天練這份' : `開始熱身 ${w.min} 分`}</button>` : ''}<button class="${w ? 'btn' : 'go'}" id="go" data-a="go">${w ? '直接第一組' : '開始'}</button></div>
+    <button class="txt" id="man" data-a="manual">${other && d < t ? `補記 ${C.md(d)}（不計時）` : '已經練完，直接補記（不計時）'}</button>`
+  },
+  warm(c) {
+    return h`<div class="big"><div><p class="who"><b>熱身</b></p><div class="clock" id="clock" role="timer"></div></div><div class="side"><button class="btn lit" id="first" data-a="first">開始第一組</button><button class="btn" id="wadd" data-a="warmadd">+1 分鐘</button></div></div>`
+  },
+  set(c) {
+    const p = c.next, x = p.x, u = C.unitOf(x), a = S.at && S.at.key === c.key && c.ent(S.at.n), pv = a && a.s[S.at.i]
+    const v = c.val(x, p.i), timed = x.unit === 's' && c.s && !c.s.manual && !S.sid
+    const ctl = h`<button class="w n" id="dw" data-a="w" data-n="${x.n}" data-i="${p.i}" aria-label="重量">${dockW(c.w(x, p.i))}</button><div class="step"><button data-a="minus" data-rep="1" aria-label="減少">−</button><button class="v" id="dv" data-a="v" aria-label="輸入數字"><span id="vv">${v}</span><small>${u}</small></button><button data-a="plus" data-rep="1" aria-label="增加">+</button></div>`
+    return h`<div class="who"><b>${label(c, p)}</b><span>${sets(c, p)}</span>${S.rest ? h`<span id="over"></span>` : ''}${pv != null ? h`<button data-a="cell" data-n="${S.at.n}" data-i="${S.at.i}">改上一組</button>` : ''}</div>
+    <div class="ctl">${ctl}<button class="go" id="ok" data-a="${timed ? 'time' : 'done'}">${timed ? '計時' : '完成'}</button></div>
+    ${timed ? h`<button class="txt" id="ok2" data-a="done">不計時，直接記 <span id="vv2">${v}</span> 秒</button>` : ''}`
+  },
+  rest(c) {
+    const p = c.next, r = S.rest, e = c.ent(r.n), v = e && e.s[r.i], x = xOf(c, r.n)
+    return h`<div class="big"><div class="clock" id="clock" role="timer"></div><div class="side"><button class="btn lit" id="skip" data-a="skip">跳過休息</button><button class="btn" id="radd" data-a="restadd">+15 秒</button></div></div>
+    <div class="track"><i id="prog"></i></div>
+    ${p ? h`<p class="nx">下一組 <b>${label(c, p)}</b> ${sets(c, p)}・${[uiW(c.w(p.x, p.i)), `${c.val(p.x, p.i)} ${C.unitOf(p.x)}`].filter(Boolean).join(' × ')}</p>` : ''}
+    ${v != null && x ? h`<div class="just"><span>剛才做了</span><button class="q" data-a="adj" data-v="-1" data-rep="1" aria-label="少一">−</button><b><span class="n" id="jv">${v}</span> ${C.unitOf(x)}</b><button class="q" data-a="adj" data-v="1" data-rep="1" aria-label="多一">+</button><button class="txt" id="undo" data-a="undo">取消這組</button></div>` : ''}`
+  },
+  hold(c) {
+    const q = S.hold, x = xOf(c, q.n), l = c.last(q.n), lv = l && (l.s[q.i] ?? l.s[l.s.length - 1])
+    return h`<div class="who"><b>${x.n}</b><span>第 ${q.i + 1} 組${q.side ? `・第 ${q.side} 邊` : ''}</span></div>
+    <div class="big"><div class="clock" id="clock" role="timer"></div><div class="side"><button class="btn lit" id="stop" data-a="stop">${q.side === 1 ? '停，換邊' : '停止並記錄'}</button><button class="btn" id="hno" data-a="holdno">不算，重來</button></div></div>
+    <p class="nx" id="htip" data-last="${lv ?? ''}">&nbsp;</p>`
+  },
+  done(c) { return h`${summary(c, '全部做完了')}<div class="row"><button class="go" id="fin2" data-a="finish">收操</button></div>` },
+  end(c) {
+    const s = c.s, today = s.date === C.ymd()
+    return h`${summary(c, `${C.weekday(s.date)} ${C.md(s.date)} 已記錄`)}<div class="row"><button class="btn lit" id="cpd2" data-a="copyday">複製紀錄</button>${S.sid ? h`<button class="btn" id="fin3" data-a="finish">改好了</button>` : c.next ? h`<button class="btn" id="res" data-a="resume">${today && !s.manual ? '繼續練' : '補記剩下的'}</button>` : ''}</div>`
+  },
+  away() {
+    const k = S.on, d = thePlan().days.find(t => t.key === k)
+    return h`<div class="who"><b>${k} ${d ? d.title : ''} 進行中</b><span class="n" id="clock"></span></div><div class="row"><button class="btn lit" id="back" data-a="back">回去繼續</button>${S.tab === 'train' ? h`<button class="btn" id="take" data-a="takeover">改練這份</button>` : ''}</div>`
+  }
+}
+function tally(s, all = sessions()) {        // 這次有幾個動作進步、退步
+  const r = { up: 0, down: 0, n: 0, list: [] }
+  s.ex.filter(C.has).forEach(e => {
+    r.n += e.s.filter(v => v != null).length
+    const l = C.lastOf(all, thePlan(), s.day, e.n, s), f = l && C.diff(e, l, e.u === 's' ? '秒' : e.u)
+    r.list.push([e, l, f])
+    if (f && f.dir > 0) r.up++; if (f && f.dir < 0) r.down++
+  })
+  return r
+}
+function summary(c, t) {
+  const r = tally(c.s)
+  return h`<div class="sum"><b>${t}</b>${r.n} 組${spent(c.s)}${r.up ? h`・<span class="up">▲ ${r.up} 項進步</span>` : ''}${r.down ? h`・<span class="down">▼ ${r.down} 項退步</span>` : ''}</div>`
+}
+
+// 每 0.2 秒只更新文字，不重畫
+let etaAt = 0
+function tick(force) {
+  const t = now(), ck = $('#clock')
+  if (S.rest && !S.rest.over && t >= S.rest.end && !touching) { S.rest.over = true; buzz([200, 80, 200]); render(); follow(); return }
+  if (S.warm && !S.warm.over && t >= S.warm.end) { S.warm.over = true; buzz([200, 80, 200]) }
+  const m = $('#dock').className
+  if (m === 'rest' && S.rest) {
+    const left = (S.rest.end - t) / 1000
+    ck.textContent = clock(Math.ceil(left)); $('#prog').style.transform = `scaleX(${Math.max(0, Math.min(1, left / S.rest.total))})`
+  } else if (m === 'warm' && S.warm) {
+    const left = (S.warm.end - t) / 1000
+    ck.textContent = left > 0 ? clock(Math.ceil(left)) : '+' + clock(-left)
+  } else if (m === 'hold' && S.hold) {
+    const v = (t - S.hold.t0) / 1000, tip = $('#htip'), lv = +tip.dataset.last || 0
+    ck.innerHTML = v < 0 ? `${Math.ceil(-v)}<small>秒後開始</small>` : `${Math.floor(v)}<small>秒</small>`
+    tip.textContent = !lv ? (v < 0 ? '準備' : '撐住') : v < lv ? `上次撐 ${lv} 秒` : `已追上上次的 ${lv} 秒`
+  } else if (m === 'away' && ck) ck.textContent = S.rest && t < S.rest.end ? clock(Math.ceil((S.rest.end - t) / 1000)) : ''
+  const ov = $('#over')
+  if (ov && S.rest) ov.textContent = `已休息 ${clock(S.rest.total + (t - S.rest.end) / 1000)}`
+  if (force || t - etaAt > 10000) {
+    etaAt = t
+    const el = $('#eta'), c = el && S.tab === 'train' && ctx()
+    if (c) el.textContent = etaText(c, modeOf(c))
+  }
+}
+function follow() {          // 下一組不在畫面裡才捲過去
+  const el = $('.ex.now'), sc = $('#scroll')
+  if (!el) return
+  const a = el.getBoundingClientRect(), b = sc.getBoundingClientRect()
+  if (a.top < b.top + 4 || a.bottom > b.bottom - 4) sc.scrollBy({ top: a.top - b.top - Math.max(16, (b.height - a.height) / 2), behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' })
+}
+
+// ---------- 圖表：一條線、一個單位；底下都有表格可以對照 ----------
+const CH = new Map()
+const plot = (id, pts, o) => { CH.set(id, [pts, o]); return h`<div class="chart" data-ch="${id}"></div>` }
+const ms = s => C.toDate(s).getTime()
+const long = s => `${+s.slice(0, 4)}/${C.md(s)}`
+function draw() {
+  document.querySelectorAll('[data-ch]').forEach(el => {
+    const g = CH.get(el.dataset.ch), w = el.clientWidth
+    if (!g || !w || el.dataset.w === String(w)) return
+    el.dataset.w = w
+    if (g[1].tape) tape(el, w, g[0], g[1]); else line(el, w, g[0], g[1])
+  })
+}
+function dates(t0, t1, w) {
+  const n = Math.max(2, Math.floor(w / 64)), span = (t1 - t0) / 864e5, a = new Date(t0), r = []
+  if (span > 900) {
+    const y0 = a.getFullYear() + 1, y1 = new Date(t1).getFullYear(), k = Math.max(1, Math.ceil((y1 - y0 + 1) / n))
+    for (let y = y0; y <= y1; y += k) r.push([new Date(y, 0, 1).getTime(), String(y)])
+  } else if (span > 75) {
+    const k = [1, 2, 3, 6, 12].find(q => span / 30.4 / q <= n) || 12
+    for (let d = new Date(a.getFullYear(), a.getMonth() + 1, 1); d.getTime() <= t1; d.setMonth(d.getMonth() + k)) r.push([d.getTime(), d.getMonth() ? `${d.getMonth() + 1}月` : String(d.getFullYear())])
+  } else {
+    const k = [1, 2, 7, 14, 28].find(q => span / q <= n) || 28
+    for (let d = new Date(t0); d.getTime() <= t1; d.setDate(d.getDate() + k)) r.push([d.getTime(), `${d.getMonth() + 1}/${d.getDate()}`])
+  }
+  return r
+}
+function line(el, W, pts, { unit, goal, name, height = 190 }) {
+  const L = 38, R = 52, T = 24, B = 28, H = height
+  const vs = pts.map(p => p.v).concat(goal ? [goal] : []), raw = (Math.max(...vs) - Math.min(...vs) || Math.max(...vs) * .1 || 1) / 3
+  const e = 10 ** Math.floor(Math.log10(raw)), st = [1, 2, 5, 10].find(k => k * e >= raw) * e
+  let lo = Math.floor(Math.min(...vs) / st) * st, hi = Math.ceil(Math.max(...vs) / st) * st
+  if (lo === hi) { lo -= st; hi += st }
+  const t0 = pts[0].t, t1 = pts[pts.length - 1].t, X = t => t1 === t0 ? (L + W - R) / 2 : L + (t - t0) / (t1 - t0) * (W - L - R), Y = v => T + (hi - v) / (hi - lo) * (H - T - B)
+  let s = ''
+  for (let v = lo; v <= hi + st / 2; v += st) s += `<line x1="${L}" x2="${W - R}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)"/><text class="n" x="${L - 8}" y="${Y(v) + 5}" text-anchor="end">${C.round(v)}</text>`
+  let px = -99
+  dates(t0, t1, W - L - R).forEach(([t, l]) => { const x = X(t); if (x - px < 44 || x > W - 20) return; px = x; s += `<text x="${x}" y="${H - 6}" text-anchor="middle">${l}</text>` })
+  if (goal) s += `<line x1="${L}" x2="${W - R}" y1="${Y(goal)}" y2="${Y(goal)}" stroke="var(--mute)" stroke-width="1.5" stroke-dasharray="5 4"/><text x="${L + 4}" y="${Y(goal) - 6}">目標 ${C.round(goal)} ${esc(unit)}</text>`
+  s += `<path d="M${pts.map(p => `${X(p.t).toFixed(1)} ${Y(p.v).toFixed(1)}`).join('L')}" fill="none" stroke="var(--mark)" stroke-width="2" stroke-linejoin="round"/>`
+  const dense = pts.length > 1 && (W - L - R) / pts.length < 12
+  pts.forEach((p, i) => { if (!dense || i === pts.length - 1) s += `<circle cx="${X(p.t)}" cy="${Y(p.v)}" r="5" fill="var(--mark)" stroke="var(--bg)" stroke-width="2"/>` })
+  const z = pts[pts.length - 1]
+  s += `<text class="e" x="${X(z.t) + 10}" y="${Y(z.v) + 7}">${C.round(z.v)}</text><g class="h" visibility="hidden"><line y1="${T - 8}" y2="${H - B}" stroke="var(--ink)"/><circle r="6" fill="var(--mark)" stroke="var(--bg)" stroke-width="2"/></g>`
+  el.innerHTML = `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" tabindex="0" role="img" aria-label="${esc(name)}，${pts.length} 筆，最近 ${C.round(z.v)} ${esc(unit)}">${s}</svg><div class="tip" hidden></div>`
+  const svg = el.firstChild, g = svg.querySelector('.h'), tip = el.lastChild
+  let at = pts.length - 1
+  const show = i => {
+    at = Math.max(0, Math.min(pts.length - 1, i))
+    const p = pts[at], x = X(p.t)
+    g.setAttribute('visibility', 'visible'); g.firstChild.setAttribute('x1', x); g.firstChild.setAttribute('x2', x)
+    g.lastChild.setAttribute('cx', x); g.lastChild.setAttribute('cy', Y(p.v))
+    tip.hidden = false; tip.textContent = `${p.l}　${p.x || `${C.round(p.v)} ${unit}`}`
+    tip.style.left = Math.max(0, Math.min(W - tip.offsetWidth, x - tip.offsetWidth / 2)) + 'px'
+  }
+  const hide = () => { g.setAttribute('visibility', 'hidden'); tip.hidden = true }
+  svg.onpointermove = svg.onpointerdown = ev => { const x = ev.clientX - svg.getBoundingClientRect().left; let b = 0; pts.forEach((p, i) => { if (Math.abs(X(p.t) - x) < Math.abs(X(pts[b].t) - x)) b = i }); show(b) }
+  svg.onpointerleave = svg.onblur = hide
+  svg.onkeydown = ev => { const d = { ArrowLeft: -1, ArrowRight: 1 }[ev.key]; if (d) { ev.preventDefault(); show(tip.hidden ? at : at + d) } }
+}
+function tape(el, W, pts, { goal, cur }) {      // 捲尺：目前在哪、離目標多遠
+  const all = pts.map(p => p.v).concat(goal || [])
+  let lo = Math.floor(Math.min(...all)) - 1, hi = Math.ceil(Math.max(...all)) + 1
+  while (hi - lo < 8) { lo--; hi++ }
+  const x0 = Math.max(26, (W - 792) / 2 + 26), u = Math.min(64, (Math.min(W, 792) - 52) / (hi - lo)), X = v => x0 + (v - lo) * u, k = u < 13 ? 5 : u < 26 ? 2 : 1
+  let s = `<defs><linearGradient id="tg" x2="0" y2="1"><stop stop-color="#ffdf4d"/><stop offset=".5" stop-color="#f7c616"/><stop offset="1" stop-color="#d99f00"/></linearGradient><linearGradient id="hg" x2="0" y2="1"><stop stop-color="#f1f2f4"/><stop offset="1" stop-color="#7c7f85"/></linearGradient></defs>
+  <rect x="${x0 - 14}" y="32" width="${W + 40}" height="42" fill="url(#tg)"/><path d="M${x0 - 20} 29h14v48h-6v-6h-8z" fill="url(#hg)"/>`
+  for (let v = lo; X(v) < W + 20; v++) {
+    const x = X(v), big = v % k === 0
+    s += `<path d="M${x} 32v${big ? 17 : 11}" stroke="#17181a" stroke-width="${big ? 2 : 1.3}"/>`
+    if (u > 20) s += `<path d="M${x + u / 2} 32v8" stroke="#17181a"/>`
+    if (big && v > lo) s += `<text x="${x}" y="69" text-anchor="middle" style="font:600 19px var(--num);fill:${v % 10 === 0 ? '#b3160e' : '#17181a'}">${v}</text>`
+  }
+  const tag = (v, t, up) => { const x = X(v), a = x < 60 ? 'start' : x > W - 60 ? 'end' : 'middle', tx = a === 'start' ? x - 8 : a === 'end' ? x + 8 : x; return `<path d="M${x} ${up ? 34 : 73}l-8 ${up ? -14 : 14}h16z" fill="#fff" stroke="#17181a" stroke-width="1.5"/><text x="${tx}" y="${up ? 15 : 103}" text-anchor="${a}" style="font:600 15px var(--sans);fill:#fff">${t}</text>` }
+  s += tag(cur, '現在', true) + (goal ? tag(goal, `目標 ${C.round(goal)}`, false) : '')
+  el.innerHTML = `<svg width="${W}" height="110" viewBox="0 0 ${W} 110" aria-hidden="true">${s}</svg>`
+}
+
+// ---------- 進步 ----------
+const daysSeen = () => [...new Set([...thePlan().days.map(d => d.key), ...sessions().map(s => s.day)])]
+function bandTrend() {
+  const t = C.ymd(), w0 = C.addDays(C.monday(t), -77), all = sessions().filter(s => s.date >= w0), n = new Set(all.map(s => s.date)).size
+  const weeks = Array.from({ length: 12 }, (_, i) => C.addDays(w0, i * 7))
+  const mon = weeks.map((w, i) => { const m = +w.slice(5, 7); return i && m === +weeks[i - 1].slice(5, 7) ? '' : `${m}月` })
+  const plan = thePlan()
+  return h`<div class="hero"><h1>${n ? h`近 12 週練了 <span class="n">${n}</span> 天` : '還沒有訓練紀錄'}</h1>${prefs().motto ? h`<p>${prefs().motto}</p>` : ''}
+  <div class="att" role="img" aria-label="近 12 週每週練了哪幾份課表">${daysSeen().map(k => {
+    const d = plan.days.find(q => q.key === k)
+    return h`<span>${isWk(k) ? k[1] : '家'}</span>${weeks.map(w => {
+      const g = all.filter(s => s.day === k && C.monday(s.date) === w), p = !g.length ? 0 : !isWk(k) || !d ? 100 : Math.max(18, Math.round(C.ratio(d, (b, i) => Math.max(0, d.blocks[b].slots[i].findIndex(x => g[0].ex.some(e => e.n === x.n))), g[0]) * 100))
+      return h`<i style="--c:${plateOf(k)[0]};--p:${p}%">${g.length > 1 ? g.length : ''}</i>`
+    })}`
+  })}<span></span>${mon.map(m => h`<span>${m}</span>`)}</div></div>`
+}
+function spark(pts) {
+  if (pts.length < 2) return ''
+  const lo = Math.min(...pts), hi = Math.max(...pts), Y = v => hi === lo ? 14 : 24 - (v - lo) / (hi - lo) * 20, X = i => 4 + i / (pts.length - 1) * 74
+  return new Raw(`<svg width="84" height="28" aria-hidden="true"><path d="M${pts.map((v, i) => `${X(i).toFixed(1)} ${Y(v).toFixed(1)}`).join('L')}" fill="none" stroke="var(--mark)" stroke-width="2" stroke-linejoin="round"/><circle cx="${X(pts.length - 1)}" cy="${Y(pts[pts.length - 1])}" r="4" fill="var(--mark)"/></svg>`)
+}
+const mark = f => !f ? '' : h`<span class="${f.dir > 0 ? 'up' : f.dir < 0 ? 'down' : 'mute'}">${f.dir > 0 ? '▲ ' : f.dir < 0 ? '▼ ' : ''}${f.t}</span>`
+function viewTrend() {
+  const all = sessions(), plan = thePlan()
+  if (!all.length) return h`<div class="wrap">${Store.sureS() ? h`<p class="empty mute">練完第一組，這裡就會開始列出每個動作跟上次差多少，以及每一次的紀錄。</p>` : waiting('讀取紀錄中…')}</div>`
+  const secs = daysSeen().map(k => {
+    const mine = all.filter(s => s.day === k), names = [...new Set(mine.flatMap(s => s.ex.filter(C.has).map(e => e.n)))]
+    const d = plan.days.find(q => q.key === k), order = []
+    if (d) C.each(d, x => order.push(x.n))
+    names.sort((a, b) => (order.indexOf(a) + 999) % 999 - (order.indexOf(b) + 999) % 999)
+    return !names.length ? '' : h`<h3>${k}${d ? ` ${d.title}` : ''}</h3><ul class="list tr">${names.map(n => {
+      const g = mine.filter(s => C.has(s.ex.find(e => e.n === n))), s = g[0], e = s.ex.find(q => q.n === n), l = C.lastOf(all, plan, k, n, s)
+      const tops = g.map(q => C.top(q.ex.find(r => r.n === n))).reverse(), wt = tops.every(t => t && t.v != null && t.k === tops[0].k) && new Set(tops.map(t => t.v)).size > 1
+      const pts = (wt ? tops.map(t => t.k === 'as' ? -t.v : t.v) : g.map(q => C.sum(q.ex.find(r => r.n === n))).reverse()).slice(-12)
+      return h`<li><button data-a="hist" data-k="${k}" data-n="${n}"><span><b>${n}</b><br><span class="n">${C.fmtRec(e)}</span></span><span>${spark(pts)}</span><span class="r">${l ? mark(C.diff(e, l, e.u === 's' ? '秒' : e.u)) : '第一次'}</span></button></li>`
+    })}</ul>`
+  })
+  return h`<div class="wrap"><section class="sec"><h2>每個動作最近一次</h2><p class="mute">跟再前一次比，紅色 ▲ 是進步、綠色 ▼ 是退步。點進去看完整紀錄。</p>${secs}</section>
+  <section class="sec"><h2>每次訓練</h2><ul class="list">${all.slice(0, S.shown).map(s => { const r = tally(s, all); return h`<li><button data-a="sess" data-id="${s.id}"><span><b>${long(s.date)} ${s.day} ${s.title}</b><br>${r.n} 組${spent(s)}${s.manual ? '・補記' : ''}</span><span class="r">${r.up ? h`<span class="up">▲ ${r.up}</span> ` : ''}${r.down ? h`<span class="down">▼ ${r.down}</span>` : ''}</span></button></li>` })}</ul>
+  <div class="acts2">${all.length > S.shown || Store.full() ? h`<button class="btn" id="mores" data-a="moreS">看更早的</button>` : ''}<button class="btn" id="cpa" data-a="copyall">複製全部（貼到試算表）</button></div></section></div>`
+}
+
+// ---------- 體態 ----------
+const METRIC = { weight: ['體重', 'kg', 7, '每週'], waist: ['腰圍', 'cm', 7, '每週'], fat: ['體脂率', '%', 30, '每月'], muscle: ['骨骼肌', 'kg', 30, '每月'], chest: ['胸圍', 'cm', 30, '每月'] }
+const RANGE = { q: ['近 3 個月', 92], y: ['近 1 年', 366], all: ['全部', 1e6] }
+const series = k => bodies().filter(b => b[k] != null).map(b => ({ t: ms(b.date), v: b[k], l: long(b.date), d: b.date }))
+const goals = () => prefs().goals || {}
+const ago = d => { const n = Math.round((ms(C.ymd()) - ms(d)) / 864e5); return n <= 0 ? '今天量的' : n === 1 ? '昨天量的' : `${long(d)} 量的，${n} 天前` }
+function bandBody() {
+  const [nm, u] = METRIC[S.metric], p = series(S.metric), z = p[p.length - 1], g = goals()[S.metric], gap = z && g ? C.round(Math.abs(z.v - g)) : 0
+  if (!z) return h`<div class="hero"><h1>${nm}還沒有紀錄</h1><p>記下第一筆，這裡會顯示離目標還有多少。</p></div>`
+  return h`<div class="hero" style="padding-bottom:6px"><h1 class="fig" aria-label="${nm} ${z.v} ${u}">${z.v}<small>${u}</small></h1><p>${nm}，${ago(z.d)}${g ? h`。${gap ? h`離目標 ${g} ${u} 還有 <b style="color:#fff">${gap} ${u}</b>` : '已經到目標了'}` : ''}</p></div>
+  ${plot('tape', p, { tape: true, goal: g, cur: z.v })}`
+}
+function viewBody() {
+  const p = series(S.metric), [nm, u] = METRIC[S.metric], t = ms(C.ymd()), inR = k => p.filter(q => t - q.t <= RANGE[k][1] * 864e5)
+  const r = S.range && inR(S.range).length > 1 ? S.range : Object.keys(RANGE).find(k => inR(k).length > 1) || 'all', pts = inR(r), g = goals()[S.metric]
+  const due = Object.entries(METRIC).slice(0, 3).filter(([k, m]) => { const z = series(k).pop(); return !z || (t - z.t) / 864e5 >= m[2] }).map(([, m]) => `${m[0]}（${m[3]}）`)
+  const rows = [...bodies()].reverse(), cols = Object.keys(METRIC).filter(k => rows.some(b => b[k] != null))
+  return h`<div class="wrap"><section class="sec"><div class="seg" role="group" aria-label="看哪個數字" style="margin-top:0">${Object.entries(METRIC).map(([k, m]) => h`<button data-a="metric" data-k="${k}" aria-pressed="${String(k === S.metric)}">${m[0]}</button>`)}</div>
+  ${due.length ? h`<p class="mute">該量了：${due.join('、')}</p>` : ''}<div class="acts2"><button class="btn red" id="badd" data-a="badd">記今天量的</button></div>
+  ${pts.length > 1 ? h`<div class="seg" role="group" aria-label="期間">${Object.entries(RANGE).map(([k, v]) => h`<button data-a="range" data-k="${k}" aria-pressed="${String(k === r)}">${v[0]}</button>`)}</div>${plot('body', pts, { unit: u, goal: g, name: nm, height: 230 })}` : p.length ? h`<p class="mute" style="margin-top:12px">再量一次就會畫出${nm}的變化。</p>` : ''}</section>
+  ${rows.length ? h`<section class="sec"><h2>每次量測</h2><div class="scroll"><table><thead><tr><th>日期</th>${cols.map(k => h`<th class="r">${METRIC[k][0]}</th>`)}<th></th></tr></thead><tbody>${rows.map(b => h`<tr><td>${long(b.date)}</td>${cols.map(k => h`<td class="n">${b[k] ?? ''}</td>`)}<td style="text-align:right"><button class="txt" style="min-width:44px" data-a="bedit" data-id="${b.id}">改</button></td></tr>`)}</tbody></table></div></section>` : ''}</div>`
+}
+
+// ---------- 課表 ----------
+const SAMPLE = `🏋️ 週一｜推
+⏰ 18:30 開始 → 19:30 收操
+━━━━━━━━━━━━━━
+🔥 熱身 5 分
+・肩環繞 10 下
+・空槓臥推 12 下
+① 槓鈴臥推
+3-4×6–10｜RPE 8｜休息 120 秒
+每組都到 10 下再加重
+上週：40kg｜10/9/8
+本週：
+② 超級組 A｜休息 75 秒
+A1 啞鈴肩推 3×8–12｜RPE 8
+上週：10kg*2｜12/12/12
+本週：
+A2 棒式 3×30–60 秒（屁股夾緊）
+上週：45/40/40
+本週：
+③ 收尾
+・繩索三頭下壓 2-3×12–15｜休息 60 秒
+上週：
+本週：
+🦵 週三｜腿
+⏰ 18:30 開始 → 19:30 收操
+━━━━━━━━━━━━━━
+🔥 熱身 5 分
+・徒手深蹲 15 下
+① 高腳杯深蹲
+3-4×8–12｜RPE 8｜休息 90 秒
+上週：16kg｜12/12/12
+本週：
+② 羅馬尼亞硬舉
+3×8–10｜休息 90 秒
+或 臀推
+3×10–12｜休息 90 秒
+上週：
+本週：
+🚣 週五｜拉
+⏰ 18:30 開始 → 19:30 收操
+━━━━━━━━━━━━━━
+① 滑輪下拉
+3-4×8–12｜RPE 8｜休息 90 秒
+上週：35kg｜10/10/9
+本週：
+② 單手啞鈴划船 3×10–12／側｜休息 60 秒
+上週：
+本週：
+🏠 在家｜伸展 10 分鐘
+━━━━━━━━━━━━━━
+・小腿伸展 30 秒／側
+・貓牛式 2×10`
+const count = d => { let n = 0; d.blocks.forEach(b => { n += b.slots.length }); return n }
+function bandPlan() {
+  const p = thePlan(), n = p.days.length
+  if (!n) return h`<div class="hero"><h1>貼上課表</h1><p>整份貼進來就能開始記錄。</p></div>`
+  return h`<div class="hero"><h1>${n} 份課表，${p.days.reduce((a, d) => a + count(d), 0)} 個動作</h1><p>複製時會照課表原來的寫法，把「上週」「本週」換成最新紀錄，可以直接貼回文件。</p><div class="acts2"><button class="btn red" id="cpw" data-a="copyweek">複製整份課表</button></div></div>`
+}
+function planInfo(t) {
+  const p = C.parsePlan(t)
+  if (!t.trim()) return ''
+  if (!p.days.length) return h`<p class="warn" style="padding:0">讀不到任何一天。每一天要用「週一｜名稱」這樣的一行開頭。</p>`
+  return h`<p class="mute">讀到 ${p.days.map(d => `${d.key} ${count(d)} 個動作`).join('、')}。</p>${p.warn.length ? h`<ul class="warn">${p.warn.map(w => h`<li>${w}</li>`)}</ul>` : ''}`
+}
+function viewPlan() {
+  const t = S.ptext ?? planText(), has = !!thePlan().days.length, pf = prefs(), [st, msg] = Store.status()
+  if (!has && !Store.sure()) return h`<div class="wrap">${waiting('讀取你的課表…')}</div>`
+  return h`<div class="wrap"><section class="sec"><h2>課表內容</h2><p class="mute">改完按套用。週幾、①②、A1／A2、組數×次數、RPE、休息秒數、上週／本週都會讀進來。</p>
+  <textarea class="in plan" id="ptext" aria-label="課表內容" spellcheck="false" autocomplete="off">${t}</textarea><div id="pinfo">${planInfo(t)}</div>
+  <div class="acts2"><button class="btn red" id="papply" data-a="papply">套用</button>${S.ptext != null && has ? h`<button class="btn" id="preset" data-a="preset">放棄修改</button>` : ''}${has ? '' : h`<button class="btn" id="sample" data-a="sample">填入範例</button>`}</div></section>
+  ${has ? h`<section class="sec"><h2>目標</h2><div class="grid2">${['weight', 'fat', 'waist'].map(k => h`<label class="f">${METRIC[k][0]}（${METRIC[k][1]}）<input class="in" id="g-${k}" inputmode="decimal" autocomplete="off" data-c="goal" data-k="${k}" value="${goals()[k] ?? ''}"></label>`)}</div></section>
+  <section class="sec"><h2>出門檢查</h2><p class="mute">一行一樣，每天會重新勾。</p><textarea class="in" id="gtext" rows="6" data-c="gear" aria-label="出門檢查清單">${(pf.gear || []).join('\n')}</textarea></section>
+  <section class="sec"><h2>提示音</h2><label class="sw"><input type="checkbox" id="snd" data-c="sound" ${pf.sound === false ? '' : new Raw('checked')}>熱身、休息、撐秒數時間到會嗶聲</label><p class="mute" style="margin-top:8px">手機鎖屏後可能聽不到，訓練時把「自動鎖定」調長最保險。計時不受影響，解鎖後會接著算。</p></section>` : ''}
+  <section class="sec"><h2>資料存在哪裡</h2><p>${st === 'local' ? '這次沒有登入或連不到帳號，紀錄只存在這台裝置的瀏覽器裡。' : '每一組都先存在這台裝置，再傳到你帳號裡只有你看得到的空間。沒訊號也能照常記錄，連上線會自動補傳。'}</p><p class="mute">目前狀態：${msg}</p>${st === 'ok' || st === 'sync' ? '' : Store.linked() ? h`<button class="btn" id="retry" data-a="retry" style="margin-top:8px">再試一次</button>` : h`<p class="mute">重新整理頁面就會再連一次${st === 'err' ? '。' : '，還沒上傳的紀錄不會不見。'}</p>`}
+  <div class="acts2"><claude-share></claude-share><claude-comment></claude-comment></div></section></div>`
+}
+function noPlan() {
+  return h`<div class="wrap"><section class="empty"><h1>先貼上你的課表</h1><p class="mute">把平常寫在文件或記事本裡的課表整份貼進來，就能照著一組一組記錄，並自動對照上週。</p>${Store.linked() ? '' : h`<p>這次沒有連到你的帳號，所以看不到之前的資料。可以重新整理再試一次。</p>`}<div class="acts2"><a class="btn red" style="text-decoration:none" href="#plan">貼上課表</a></div></section></div>`
+}
+
+// ---------- 面板 ----------
+let SH = null, K = null
+const head = t => h`<header><h2>${t}</h2><button class="x" id="shx" data-a="close" aria-label="關閉">✕</button></header>`
+function sheet(fn) {
+  SH = fn; const d = $('#sheet')
+  d._h = ''; show(d, fn()); if (!d.open) d.showModal(); d.scrollTop = 0; draw()
+}
+const shut = () => { const d = $('#sheet'); SH = null; K = null; if (d.open) d.close() }
+let toastT = 0
+const above = () => { const dk = $('#dock'); $('#toast').style.bottom = (matchMedia('(min-width:940px)').matches || dk.hidden ? 0 : dk.offsetHeight) + 'px' }     // 永遠在操作列上方
+function toast(t, lab, fn) {
+  const el = $('#toast')
+  clearTimeout(toastT)
+  paint(el, h`<span>${t}</span>${lab ? h`<button id="tundo">${lab}</button>` : ''}`)
+  above()
+  if (lab) $('#tundo').onclick = () => { paint(el, ''); fn() }
+  toastT = setTimeout(() => paint(el, ''), lab ? 8000 : 3200)
+}
+async function copy(t, ok) {
+  try { await navigator.clipboard.writeText(t); shut(); toast(ok) } catch {
+    sheet(() => h`<div class="sh">${head('手動複製')}<p class="mute">瀏覽器不讓自動複製，請全選後複製。</p><textarea class="in plan" id="cpt" readonly>${t}</textarea></div>`)
+    $('#cpt').select()
+  }
+}
+
+// 重量／次數鍵盤
+const KIND = { kg: ['一般', 'kg'], x2: ['一對', 'kg×2'], as: ['輔助', 'kg 輔助'], bw: ['自重', ''] }
+function openPad(key, n, i, w) {
+  const c = ctx(key), x = xOf(c, n)
+  if (w) {
+    const p = C.parseW(c.w(x, i)) || { k: 'kg' }
+    K = { w: true, key, n, i, k: KIND[p.k] ? p.k : 'kg', t: p.v != null ? String(p.v) : '', fresh: true, whole: false }
+  } else { const e = c.ent(n); K = { key, n, i, t: String(e && e.s[i] != null ? e.s[i] : c.val(x, i)), fresh: true, had: !!e && e.s[i] != null } }
+  sheet(padView)
+}
+function padView() {
+  const c = ctx(K.key), x = xOf(c, K.n), keys = no => h`<div class="keys">${['1', '2', '3', '4', '5', '6', '7', '8', '9', no ? '' : '.', '0', '⌫'].map(k => k ? h`<button data-a="pad" data-k="${k}" aria-label="${k === '⌫' ? '刪一個字' : k}">${k}</button>` : h`<span></span>`)}</div>`
+  if (!K.w) return h`<div class="sh">${head(`${K.n} 第 ${K.i + 1} 組`)}<div class="show"><button class="btn" id="pm" data-a="padadd" data-v="-1" aria-label="少一">−1</button><output>${K.t || '0'}<small>${C.unitOf(x)}</small></output><button class="btn" id="pp" data-a="padadd" data-v="1" aria-label="多一">+1</button></div>${keys(true)}
+    <div class="row">${K.had ? h`<button class="btn" id="pclr" data-a="padclear">清除這組</button>` : ''}<button class="btn red" id="pok" data-a="padok" style="height:52px">${K.had ? '確定' : '完成這組'}</button></div></div>`
+  const e = c.ent(K.n), used = [...new Set(sessions().flatMap(s => s.ex.filter(q => q.n === K.n).flatMap(q => q.s.map((_, i) => C.wAt(q, i)))).concat(thePlan().days.flatMap(d => { const r = []; C.each(d, q => { if (q.n === K.n) r.push(...[q.base.this, q.base.last].filter(Boolean).map(b => b.w)) }); return r })))].filter(w => { const p = C.parseW(w); return p && KIND[p.k] }).slice(0, 6)
+  const mid = e && e.s.slice(0, K.i).some(v => v != null)
+  return h`<div class="sh">${head(`${K.n} 重量`)}<div class="seg" role="group" aria-label="種類" style="margin:4px 0 8px">${Object.entries(KIND).map(([k, v]) => h`<button data-a="padk" data-k="${k}" aria-pressed="${String(k === K.k)}">${v[0]}</button>`)}</div>
+  ${used.length ? h`<div class="chips">${used.map(w => h`<button data-a="padw" data-w="${w}">${uiW(w)}</button>`)}</div>` : ''}
+  ${K.k === 'bw' ? h`<div class="show"><output style="font-size:40px">自重</output></div>` : h`<div class="show"><button class="btn" id="pm" data-a="padadd" data-v="-2.5">−2.5</button><output>${K.t || '0'}<small>${KIND[K.k][1]}</small></output><button class="btn" id="pp" data-a="padadd" data-v="2.5">+2.5</button></div>${keys()}`}
+  ${mid ? h`<div class="seg" role="group" aria-label="套用到" style="margin:12px 0 0"><button data-a="padall" data-v="" aria-pressed="${String(!K.whole)}">第 ${K.i + 1} 組起</button><button data-a="padall" data-v="1" aria-pressed="${String(K.whole)}">整個動作</button></div>` : ''}
+  <div class="row"><button class="btn red" id="pok" data-a="padok" style="height:52px">確定</button></div></div>`
+}
+function padKey(k) {
+  if (k === '⌫') K.t = K.fresh ? '' : K.t.slice(0, -1)
+  else if (K.fresh) K.t = k === '.' ? '0.' : k
+  else if (K.t.length < 6 && !(k === '.' && K.t.includes('.'))) K.t = (K.t === '0' && k !== '.' ? '' : K.t) + k
+  K.fresh = false; show($('#sheet'), padView())
+}
+
+function exSheet(key, n) {
+  return () => {
+    const c = ctx(key), x = xOf(c, n), e = c && c.ent(n), rows = sessions().flatMap(s => s.ex.filter(q => q.n === n && C.has(q)).map(q => ({ s, q }))), asc = rows.filter(r => r.s.day === key).reverse(), u = x ? C.unitOf(x) : '下'
+    const base = []; thePlan().days.forEach(d => C.each(d, q => { if (q.n === n) [['this', '本週'], ['last', '上週']].forEach(([k, t]) => { if (C.has(q.base[k])) base.push([`課表原有（${d.key}・${t}）`, C.fmtRec(q.base[k])]) }) }))
+    const tops = asc.map(r => ({ r, t: C.top(r.q) })).filter(o => o.t && o.t.v != null), kd = tops.length && tops[tops.length - 1].t.k
+    const P = (r, v) => ({ t: ms(r.s.date), v, l: C.md(r.s.date), x: C.fmtRec(r.q) })
+    const w = tops.filter(o => o.t.k === kd).map(o => P(o.r, o.t.v)), sum = asc.map(r => P(r, C.sum(r.q)))
+    return h`<div class="sh">${head(n)}${x ? h`<p class="mute">${[C.target(x), x.rpe && `RPE ${x.rpe}`, ...x.notes].filter(Boolean).join('・')}</p>` : ''}
+    ${c && c.s && x ? h`<label class="f" style="margin-top:12px">這次的備註<textarea class="in" id="note" rows="2" data-c="note" data-k="${key}" data-n="${n}">${e && e.note || ''}</textarea></label>` : ''}
+    ${w.length > 1 ? h`<h3 style="margin-top:14px">${key}${kd === 'as' ? '的輔助重量（越低越強）' : '最重一組'}</h3>${plot('exw', w, { unit: 'kg', name: '重量', height: 150 })}` : ''}
+    ${sum.length > 1 ? h`<h3 style="margin-top:10px">${key}${u === '秒' ? '總秒數' : u === '下' ? '總次數' : '總和'}</h3>${plot('exs', sum, { unit: u, name: '總量', height: 150 })}` : ''}
+    <div class="scroll" style="margin-top:10px"><table><tbody>${rows.map(({ s, q }) => h`<tr><td>${long(s.date)} ${s.day}${q.note ? h`<br><span class="mute">${q.note}</span>` : ''}</td><td class="n">${C.fmtRec(q)}</td></tr>`)}${base.map(([a, b]) => h`<tr><td class="mute">${a}</td><td class="n">${b}</td></tr>`)}${rows.length + base.length ? '' : h`<tr><td class="mute">還沒有紀錄</td></tr>`}</tbody></table></div>
+    ${e && C.has(e) && x ? h`<div class="acts2"><button class="btn" id="clrx" data-a="clearx" data-k="${key}" data-n="${n}">清除這次的紀錄</button></div>` : ''}</div>`
+  }
+}
+const sessSheet = id => () => {
+  const s = sessions().find(q => q.id === id)
+  if (!s) return h`<div class="sh">${head('找不到這筆紀錄')}</div>`
+  const r = tally(s), can = thePlan().days.some(d => d.key === s.day)
+  return h`<div class="sh">${head(`${s.day} ${s.title}`)}<p class="mute">${long(s.date)}・${r.n} 組${spent(s)}${s.manual ? '・補記' : `・${hm(s.startedAt)} 開始`}</p>
+  <table style="margin-top:6px"><tbody>${r.list.map(([e, , f]) => h`<tr><td>${e.n}${e.note ? h`<br><span class="mute">${e.note}</span>` : ''}</td><td class="n">${C.fmtRec(e)}<br><span style="font-size:15px;font-family:var(--sans)">${mark(f)}</span></td></tr>`)}</tbody></table>
+  <div class="acts2">${can ? h`<button class="btn" id="sed" data-a="sedit" data-id="${id}">修改</button>` : ''}<button class="btn" id="scp" data-a="scopy" data-id="${id}">複製</button><button class="btn" id="sdl" data-a="sdel" data-id="${id}">刪除</button></div></div>`
+}
+function bodySheet(id) {
+  const b = id ? bodies().find(q => q.id === id) : { date: C.ymd() }
+  sheet(() => h`<form class="sh" id="bf" data-id="${id || ''}">${head(id ? '修改量測' : '記一筆量測')}<div class="grid2"><label class="f">日期<input class="in" type="date" id="b-date" value="${b.date}" max="${C.ymd()}" required></label>${Object.entries(METRIC).map(([k, m]) => h`<label class="f">${m[0]}（${m[1]}）<input class="in" id="b-${k}" inputmode="decimal" autocomplete="off" value="${b[k] ?? ''}"></label>`)}</div>
+  <p class="warn" id="berr" style="padding:0" role="alert"></p><div class="acts2"><button class="btn red" id="bok" type="submit">存起來</button>${id ? h`<button class="btn" type="button" id="bdl" data-a="bdel" data-id="${id}">刪除</button>` : ''}</div></form>`)
+}
+let gearMem = null                      // 瀏覽器不給存的時候，至少這次打開還記得
+const gearDone = () => { let g = gearMem; try { g = g || JSON.parse(localStorage.getItem('fit:gear')) } catch {} return g && g.d === C.ymd() ? g.i.filter(t => (prefs().gear || []).includes(t)) : [] }
+const gearSheet = () => { const got = gearDone(), all = prefs().gear || []; return h`<div class="sh">${head(got.length === all.length ? '都帶了，出門' : `還差 ${all.length - got.length} 樣`)}<div class="chk">${all.map(t => h`<button data-a="gearx" data-n="${t}" aria-pressed="${String(got.includes(t))}">${t}</button>`)}</div></div>` }
+
+// ---------- 匯出 ----------
+function recOf(ref) {           // 給 exportText：某天某動作的「本週」「上週」文字；那天還沒有任何紀錄就維持原文
+  return (day, names) => {
+    const logs = sessions().filter(s => s.day === day && (!ref || s.date <= ref.date)), t = C.ymd(), wk = C.monday(t)
+    if (!logs.length) return null
+    const hit = s => s.ex.find(e => names.includes(e.n) && C.has(e)), txt = e => e ? (e.n !== names[0] ? e.n + ' ' : '') + C.fmtRec(e) : ''
+    const cur = ref || logs.find(s => isWk(day) ? C.monday(s.date) === wk : s.date === t), prev = logs.find(s => s !== cur && (!cur || s.date < cur.date || s.id !== cur.id) && hit(s))
+    let last = prev && txt(hit(prev))
+    if (!last) { const d = thePlan().days.find(q => q.key === day); if (d) C.each(d, x => { if (!last && names.includes(x.n)) last = C.fmtRec(x.base.this) || C.fmtRec(x.base.last) }) }
+    return { this: cur ? txt(hit(cur)) : '', last }
+  }
+}
+
+// ---------- 動作 ----------
+function begin(manual) {
+  const c = ctx(), t = C.ymd(), d = dateOf(c.key), n = now()
+  S.sid = ''; S.cur = S.at = S.rest = S.hold = S.warm = null; S.val = {}
+  S.draft = { id: newId('s'), date: manual && d < t ? d : t, day: c.key, title: c.d.title, startedAt: manual ? 0 : n, lastAt: manual ? 0 : n, ...(manual ? { manual: true } : {}), ex: [] }
+  S.on = manual ? '' : c.key
+  awake()
+}
+const calm = () => { S.rest = S.hold = S.warm = null; Snd.stop() }
+const stepOf = (c, n, i) => c.steps.find(p => p.x.n === n && p.i === i)
+function endLive(key) {          // 收操：一組都沒做就當沒來過
+  const s = sessOf(key, true)
+  calm(); Snd.free(); S.on = ''; S.at = S.cur = null; S.val = {}
+  if (!s || !s.ex.some(C.has)) { S.draft = null; return }
+  const { id, at, ...d } = s
+  Store.put('log/sessions/' + id, { ...d, endedAt: now() })
+}
+function finishSet(c, p, v) {
+  const s = c.s, live = S.on === c.key && !S.sid && !(s && (s.manual || s.endedAt))
+  calm(); S.cur = null; S.at = { key: c.key, n: p.x.n, i: p.i }
+  delete S.val[`${c.key}|${p.x.n}|${p.i}`]
+  setVal(c.key, p.x, p.i, v)
+  if (live && p.rest && ctx().next) {
+    S.rest = { n: p.x.n, i: p.i, end: now() + p.rest * 1000, total: p.rest }
+    Snd.plan(Snd.toEnd(S.rest.end)); awake()
+  }
+  render(); follow()
+}
+function bump(k) {
+  const c = ctx(), p = c.next, v = c.val(p.x, p.i), t = Math.max(0, v + k * (p.x.unit === 's' && v + (k < 0 ? -1 : 0) >= 20 ? 5 : 1))
+  S.val[`${c.key}|${p.x.n}|${p.i}`] = t; keepS()
+  ;[$('#vv'), $('#vv2'), $('.cells .at')].forEach(el => { if (el) el.textContent = t })
+}
+
+const act = {
+  close: shut,
+  day(d) { S.day = d.k; S.sid = ''; S.cur = null; render(); $('#scroll').scrollTop = 0 },
+  // 開始與熱身
+  warm() { begin(); S.warm = { end: now() + ctx().d.warm.min * 60000 }; Snd.plan(Snd.toEnd(S.warm.end)); render() },
+  warmadd() { S.warm = { end: Math.max(now(), S.warm.end) + 60000 }; Snd.plan(Snd.toEnd(S.warm.end)); render() },
+  first() { calm(); render(); follow() },
+  go() { begin(); render(); follow() },
+  manual() { begin(true); render(); follow() },
+  // 記一組
+  minus: () => bump(-1),
+  plus: () => bump(1),
+  done() { const c = ctx(); if (c.next) finishSet(c, c.next, c.val(c.next.x, c.next.i)) },
+  w(d) {
+    const m = modeOf(ctx())
+    if (m === 'idle') return toast('先按下面的開始或補記，就能改重量')
+    if (m === 'away' && !ctx().s) return toast(`${S.on} 還在進行中`)
+    openPad(S.day, d.n, +d.i, true)
+  },
+  v() { const p = ctx().next; openPad(S.day, p.x.n, p.i) },
+  cell(d) {
+    const c = ctx(), m = modeOf(c), i = +d.i, e = c.ent(d.n)
+    if (e && e.s[i] != null) return openPad(c.key, d.n, i)
+    if (m === 'away') return toast(`${S.on} 還在進行中`)
+    if (m === 'idle') { if (isWk(c.key) && dateOf(c.key) !== C.ymd()) return toast('先在下面選「今天練這份」或補記'); begin() }
+    if (m === 'warm' || m === 'hold') calm()
+    if (m === 'end') S.sid = c.s.id
+    S.cur = { key: c.key, n: d.n, i }; render()
+  },
+  more(d) {
+    const c = ctx(), x = xOf(c, d.n), n = c.cnt(x), m = modeOf(c)
+    if (m === 'away') return toast(`${S.on} 還在進行中`)
+    if (m === 'end') S.sid = c.s.id
+    edit(c.key, s => { entry(s, x, c).more = n + 1 })
+    S.cur = { key: c.key, n: d.n, i: n }; render()
+  },
+  alt(d) { const c = ctx(); S.pick[c.pk(+d.b, +d.t)] = +d.k; S.cur = null; render() },
+  // 撐秒數：5 秒準備，追上上次會嗶一聲；左右各做的會問第二邊
+  time() { const c = ctx(), p = c.next; S.hold = { n: p.x.n, i: p.i, side: p.x.per === '側' ? 1 : 0 }; act.hold0() },
+  hold0() {
+    const c = ctx(), q = S.hold, x = xOf(c, q.n), l = c.last(q.n), lv = l && (l.s[q.i] ?? l.s[l.s.length - 1])
+    S.rest = null; q.t0 = now() + 5000
+    Snd.plan([...Snd.toEnd(q.t0), ...(lv ? [[q.t0 + lv * 1000, 880, .35]] : []), ...(x.reps && x.reps[1] !== lv ? [[q.t0 + x.reps[1] * 1000, 990, .55]] : [])])
+    render()
+  },
+  stop() {
+    const q = S.hold, v = Math.floor((now() - q.t0) / 1000), c = ctx()
+    if (v < 1) return act.holdno()
+    if (q.side === 1) { S.hold = { ...q, side: 2, first: v }; return act.hold0() }
+    finishSet(c, stepOf(c, q.n, q.i), q.first ? Math.min(q.first, v) : v)
+  },
+  holdno() { S.hold = null; Snd.stop(); render() },
+  // 休息
+  restadd() { const r = S.rest; r.end += 15000; r.total += 15; Snd.plan(Snd.toEnd(r.end)); render() },
+  skip() { calm(); render(); follow() },
+  adj(d) { const c = ctx(), r = S.rest, e = c.ent(r.n); setVal(c.key, xOf(c, r.n), r.i, Math.max(0, e.s[r.i] + +d.v)); render() },
+  undo() { const c = ctx(), r = S.rest; S.val[`${c.key}|${r.n}|${r.i}`] = c.ent(r.n).s[r.i]; calm(); S.at = null; setVal(c.key, xOf(c, r.n), r.i, null); S.cur = { key: c.key, n: r.n, i: r.i }; render() },
+  // 結束
+  finish() {
+    const c = ctx(), s = c.s
+    if (S.sid) S.sid = ''
+    else if (s && s.manual) { if (s.ex.some(C.has)) edit(c.key, t => { t.closed = true }); else S.draft = null }
+    else endLive(c.key)
+    awake(); render(); $('#scroll').scrollTop = 0
+  },
+  resume() {
+    const c = ctx(), s = c.s
+    if (s.date === C.ymd() && !s.manual) { S.on = c.key; edit(c.key, t => { delete t.endedAt; t.lastAt = now() }); awake() } else S.sid = s.id
+    render(); follow()
+  },
+  back() { S.day = S.on; S.sid = ''; if (S.tab !== 'train') location.hash = 'train'; render(); follow() },
+  takeover() { endLive(S.on); render() },
+  copyday() { copy(C.exportText(thePlan(), recOf(S.sid ? ctx().s : null), S.day), '已複製，可以貼回課表文件') },
+  copyweek() { copy(C.exportText(thePlan(), recOf()), '整份課表已複製，可以貼回文件') },
+  copyall() { copy(C.table(sessions()), '已複製，到試算表貼上就會分欄') },
+  // 面板
+  ex(d) { sheet(exSheet(S.day, d.n)) },
+  hist(d) { sheet(exSheet(d.k, d.n)) },
+  clearx(d) {
+    const c = ctx(d.k), old = JSON.parse(JSON.stringify(c.ent(d.n)))
+    shut(); edit(d.k, s => { s.ex = s.ex.filter(e => e.n !== d.n) }); render()
+    toast(`已清除 ${d.n}`, '復原', () => { edit(d.k, s => { s.ex = s.ex.filter(e => e.n !== d.n).concat(old) }); render() })
+  },
+  sess(d) { sheet(sessSheet(d.id)) },
+  sedit(d) { const s = sessions().find(q => q.id === d.id); shut(); S.sid = d.id; S.day = s.day; S.cur = S.at = null; location.hash = 'train'; render(); $('#scroll').scrollTop = 0 },
+  scopy(d) { const s = sessions().find(q => q.id === d.id); copy(thePlan().days.some(q => q.key === s.day) ? C.exportText(thePlan(), recOf(s), s.day) : s.ex.map(e => `${e.n} ${C.fmtRec(e)}`).join('\n'), '已複製這次的紀錄') },
+  sdel(d) {
+    const { id, at, ...s } = sessions().find(q => q.id === d.id)
+    shut(); if (S.on === s.day && isLive(s)) { calm(); S.on = '' } if (S.sid === id) S.sid = ''
+    Store.del('log/sessions/' + id); toast(`已刪除 ${C.md(s.date)} ${s.day}`, '復原', () => Store.put('log/sessions/' + id, s))
+  },
+  moreS() { S.shown += 20; if (S.shown >= sessions().length) Store.more(); render() },
+  gear() { sheet(gearSheet) },
+  gearx(d) { const g = gearDone(), i = g.includes(d.n) ? g.filter(t => t !== d.n) : [...g, d.n]; gearMem = { d: C.ymd(), i }; try { localStorage.setItem('fit:gear', JSON.stringify(gearMem)) } catch {} show($('#sheet'), gearSheet()); render() },
+  // 鍵盤
+  pad: d => padKey(d.k),
+  padk(d) { K.k = d.k; show($('#sheet'), padView()) },
+  padw(d) { const p = C.parseW(d.w); K.k = p.k; K.t = p.v != null ? String(p.v) : ''; K.fresh = true; show($('#sheet'), padView()) },
+  padadd(d) { K.t = String(Math.max(0, C.round((parseFloat(K.t) || 0) + +d.v))); K.fresh = true; show($('#sheet'), padView()) },
+  padall(d) { K.whole = !!d.v; show($('#sheet'), padView()) },
+  padok() {
+    const q = K, c = ctx(q.key), x = xOf(c, q.n), v = parseFloat(q.t)
+    if (q.w) { if (q.k !== 'bw' && !Number.isFinite(v)) return shut(); shut(); setW(q.key, x, q.i, C.fmtW(q.k === 'bw' ? { k: 'bw' } : { k: q.k, v }), q.whole) }
+    else { shut(); const n = Number.isFinite(v) ? v : 0; if (!q.had) return finishSet(ctx(), stepOf(ctx(), q.n, q.i), n); setVal(q.key, x, q.i, n) }
+    render()
+  },
+  padclear() { const q = K, c = ctx(q.key), x = xOf(c, q.n); shut(); if (S.rest && S.rest.n === q.n && S.rest.i === q.i) calm(); edit(q.key, s => { const e = s.ex.find(t => t.n === q.n); if (e && e.more && q.i === e.more - 1) e.more = q.i }); setVal(q.key, x, q.i, null); render() },
+  // 體態
+  metric(d) { S.metric = d.k; render() },
+  range(d) { S.range = d.k; render() },
+  badd: () => bodySheet(''),
+  bedit: d => bodySheet(d.id),
+  bdel(d) { const { id, at, ...b } = bodies().find(q => q.id === d.id); shut(); Store.del('log/body/' + id); toast(`已刪除 ${long(b.date)}`, '復原', () => Store.put('log/body/' + id, b)) },
+  // 課表
+  papply() {
+    const t = $('#ptext').value, p = C.parsePlan(t)
+    if (!p.days.length) { paint($('#pinfo'), planInfo(t.trim() ? t : '（空白）')); return }
+    const old = planText(), n = `課表已更新，共 ${p.days.length} 份`
+    S.ptext = null; Store.put('plan', { text: t }); render()
+    if (old && old !== t) toast(n, '復原', () => { S.ptext = null; Store.put('plan', { text: old }) }); else toast(n)
+  },
+  preset() { S.ptext = null; $('#ptext').blur(); render() },
+  sample() { S.ptext = SAMPLE; render() },
+  retry() { Store.retry(); toast('重新連線中') }
+}
+const changed = {
+  sdate(el) { const c = ctx(); if (el.value && el.value <= C.ymd()) edit(c.key, s => { s.date = el.value }); render() },
+  note(el) { const c = ctx(el.dataset.k), x = xOf(c, el.dataset.n); if (c.s && x) edit(c.key, s => { const e = entry(s, x, c); e.note = el.value.trim(); if (!e.note) delete e.note }) },
+  goal(el) { const v = parseFloat(el.value), g = { ...goals() }; if (v > 0) g[el.dataset.k] = v; else delete g[el.dataset.k]; setPrefs({ goals: g }) },
+  gear(el) { setPrefs({ gear: [...new Set(el.value.split('\n').map(t => t.trim()).filter(Boolean))] }) },
+  sound(el) { setPrefs({ sound: el.checked }); if (el.checked) Snd.plan([[now() + 80, 990, .4]]); else Snd.stop() }
+}
+
+// ---------- 事件：全部掛在 document，畫面重畫也不用重綁 ----------
+let held = false, press = 0, touching = false, later = false
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-a]')
+  if (e.target === $('#sheet')) return shut()
+  if (!b) return
+  if (held && b.dataset.rep) { held = false; return }
+  act[b.dataset.a](b.dataset)
+})
+document.addEventListener('pointerdown', e => {      // 按住 − ＋ 連續加減
+  touching = true; held = false; clearInterval(press); clearTimeout(press)
+  const b = e.target.closest('[data-rep]')
+  if (b) { const d = { ...b.dataset }; press = setTimeout(() => { held = true; press = setInterval(() => act[d.a](d), 90) }, 420) }
+})
+for (const t of ['pointerup', 'pointercancel']) document.addEventListener(t, () => {
+  clearInterval(press); clearTimeout(press)
+  setTimeout(() => { touching = false; if (later) { later = false; render() } }, 60)
+})
+document.addEventListener('contextmenu', e => { if (e.target.closest('[data-rep]')) e.preventDefault() })
+document.addEventListener('change', e => { const f = changed[e.target.dataset && e.target.dataset.c]; if (f) f(e.target) })
+document.addEventListener('input', e => {
+  if (e.target.id !== 'ptext') return
+  S.ptext = e.target.value === planText() ? null : e.target.value
+  paint($('#pinfo'), planInfo(e.target.value)); keepS()
+})
+document.addEventListener('focusout', () => soon())
+document.addEventListener('submit', e => {
+  e.preventDefault()
+  if (e.target.id !== 'bf') return
+  const id = e.target.dataset.id || newId('b'), b = { date: $('#b-date').value }, lim = { weight: [20, 300], waist: [30, 200], fat: [2, 70], muscle: [5, 100], chest: [30, 200] }, err = $('#berr')
+  for (const [k, m] of Object.entries(METRIC)) {
+    const t = $('#b-' + k).value.trim().replace(',', '.'), v = parseFloat(t)
+    if (!t) continue
+    if (!/^\d+(\.\d+)?$/.test(t) || v < lim[k][0] || v > lim[k][1]) { err.textContent = `${m[0]}要填 ${lim[k][0]}–${lim[k][1]} 之間的數字`; $('#b-' + k).focus(); return }
+    b[k] = v
+  }
+  if (!b.date || b.date > C.ymd()) { err.textContent = '日期不對'; return }
+  if (Object.keys(b).length < 2) { err.textContent = '至少填一個數字'; return }
+  shut(); Store.put('log/body/' + id, b)
+  const k = Object.keys(METRIC).find(q => b[q] != null); if (b[S.metric] == null) S.metric = k
+  render(); toast('存好了')
+})
+document.addEventListener('keydown', e => {
+  if (K && $('#sheet').open) {
+    if (/^[0-9.]$/.test(e.key) && !(e.key === '.' && !K.w)) { e.preventDefault(); padKey(e.key) }
+    else if (e.key === 'Backspace') { e.preventDefault(); padKey('⌫') }
+    else if (e.key === 'Enter' && !e.target.closest('[data-a]:not(#pok):not(#shx)')) { e.preventDefault(); act.padok() }
+  }
+})
+$('#sheet').addEventListener('close', () => { SH = null; K = null; render() })
+
+// ---------- 畫面 ----------
+const TABS = { train: ['訓練', bandTrain, viewTrain], trend: ['進步', bandTrend, viewTrend], body: ['體態', bandBody, viewBody], plan: ['課表', bandPlan, viewPlan] }
+function tidy() {           // 換日、換課表、別台裝置的變動，都在這裡把狀態修正
+  const t = C.ymd(), days = thePlan().days.map(d => d.key), known = Store.sureS()
+  if (!days.length) return            // 課表還沒讀到，什麼都先別動
+  if (S.draft && S.draft.date !== t && !S.draft.manual) S.draft = null
+  if (S.sid && known && !sessions().some(s => s.id === S.sid)) S.sid = ''
+  if (!S.on || !days.includes(S.on)) { const s = sessions().find(q => isLive(q) && days.includes(q.day)); S.on = s ? s.day : '' }
+  if (S.seen !== t || !days.includes(S.day)) {
+    const wd = C.weekday(t)
+    S.day = S.on || (days.includes(wd) ? wd : days.find(k => !isWk(k)) || days[0]); S.seen = t; S.sid = ''
+  }
+  if (S.hold || S.rest || S.warm) {      // 計時中的那一場不見了、結束了，或動作從課表拿掉了
+    const s = S.on && sessOf(S.on, true), gone = q => q && !xOf(ctx(S.on), q.n)
+    if (S.on ? (s ? s.endedAt : known) || gone(S.hold) || gone(S.rest) : known) S.hold = S.rest = S.warm = null
+  }
+}
+const where = a => !a || !a.dataset ? '' : a.id ? '#' + CSS.escape(a.id) : a.dataset.a ? '[data-a]' + Object.entries(a.dataset).map(([k, v]) => `[data-${k}="${CSS.escape(v)}"]`).join('') : ''
+function render() {
+  tidy()
+  const a = document.activeElement, keep = where(a), busy = a && a.matches('textarea,input') && !a.readOnly
+  document.querySelectorAll('nav a').forEach(el => { if (el.hash === '#' + S.tab) el.setAttribute('aria-current', 'page'); else el.removeAttribute('aria-current') })
+  const [st, msg] = Store.status(), sy = $('#sync')
+  sy.className = st; sy.textContent = st === 'ok' ? '' : msg; sy.hidden = st === 'ok'
+  const [, band, view] = TABS[S.tab]
+  show($('#band-in'), band())
+  if (!(busy && $('#view').contains(a))) show($('#view'), view())
+  dock()
+  if (SH && !(busy && $('#sheet').contains(a))) show($('#sheet'), SH())
+  draw(); above(); keepS()
+  if (keep && !busy && document.activeElement !== a) { const el = document.querySelector(keep); if (el) el.focus({ preventScroll: true }) }
+}
+let queued = 0
+const soon = () => { if (!queued) queued = setTimeout(() => { queued = 0; if (touching) later = true; else render() }, 0) }
+function route() {
+  const t = location.hash.slice(1), old = S.tab
+  S.tab = TABS[t] ? t : 'train'
+  render(); if (old !== S.tab) $('#scroll').scrollTop = 0
+}
+function start(saved) {
+  let s = null
+  try { s = JSON.parse(sessionStorage.getItem('fit:ui')) } catch {}
+  S = { ...S, ...s, ...(saved && saved.tab ? saved : {}) }
+  if (TABS[location.hash.slice(1)]) S.tab = location.hash.slice(1)
+  addEventListener('hashchange', route)
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) { render(); awake() } })
+  const size = new ResizeObserver(() => draw()); size.observe($('#scroll')); size.observe($('#sheet'))
+  Store.on(soon); render(); Store.start(); setInterval(tick, 200)
+}
+const hot = window.claude && window.claude.hot
+if (hot && hot.snapshot) hot.snapshot(() => S)
+if (hot && hot.ready) hot.ready(start); else start(hot && hot.data)
+}
+</script>
+</body>
+</html>
