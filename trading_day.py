@@ -1,7 +1,7 @@
 """判斷某日是否為台股交易日。
 
 用法 (本機):
-    python trading_day.py            # 看「今日」
+    python trading_day.py            # 最近一個盤後資料已公布的交易日
     python trading_day.py 20260527   # 看指定日期
 
 GitHub Actions 用法：寫入 $GITHUB_OUTPUT (is_trading=true/false, date=YYYYMMDD)。
@@ -10,7 +10,7 @@ GitHub Actions 用法：寫入 $GITHUB_OUTPUT (is_trading=true/false, date=YYYYM
 """
 import os
 import sys
-from datetime import date, datetime
+from datetime import date, datetime, timedelta, timezone
 
 # 台股休市日 (週六日自動排除、不需在此列出)。需每年補進新公告假日。
 # 主要來源：TWSE 開休市日期 / TAIFEX 行事曆
@@ -72,6 +72,20 @@ def is_trading_day(d: date) -> bool:
     return True
 
 
+def latest_session(now: datetime) -> date:
+    """最近一個盤後資料已公布 (15:00 後) 的交易日。
+
+    GitHub 排程常延遲數小時甚至跨日：週五的排程拖到週六凌晨才跑時，目標仍應是週五，
+    不能拿「今天」去判斷是否為交易日，否則整天資料會漏掉。
+    """
+    d = now.date()
+    if now.hour < 15:
+        d -= timedelta(days=1)
+    while not is_trading_day(d):
+        d -= timedelta(days=1)
+    return d
+
+
 def _emit_github_output(key, value):
     out_path = os.environ.get("GITHUB_OUTPUT")
     if out_path:
@@ -84,7 +98,7 @@ def main():
     if arg:
         target = datetime.strptime(arg, "%Y%m%d").date()
     else:
-        target = date.today()
+        target = latest_session(datetime.now(timezone(timedelta(hours=8))))
 
     td = is_trading_day(target)
     date_str = target.strftime("%Y%m%d")

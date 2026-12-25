@@ -2,6 +2,8 @@ import io
 import requests
 import urllib3
 import pandas as pd
+from requests.adapters import HTTPAdapter
+from urllib3.util.retry import Retry
 
 urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 
@@ -9,6 +11,12 @@ HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
                   "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Safari/537.36"
 }
+
+# 期交所偶爾逾時或回 403/5xx，一次失敗就會漏掉整天資料 → 自動重試。都是查詢，重送無副作用。
+_SESSION = requests.Session()
+_SESSION.mount("https://", HTTPAdapter(max_retries=Retry(
+    total=3, backoff_factor=5, status_forcelist=(403, 429, 500, 502, 503, 504), allowed_methods=None,
+)))
 
 FUT_URL = "https://www.taifex.com.tw/cht/3/futContractsDateDown"
 OPT_URL = "https://www.taifex.com.tw/cht/3/callsAndPutsDateDown"
@@ -28,7 +36,7 @@ def _post_csv(url, date_slash):
         "queryEndDate": date_slash,
         "commodityId": "",
     }
-    r = requests.post(url, data=data, headers=HEADERS, timeout=30, verify=False)
+    r = _SESSION.post(url, data=data, headers=HEADERS, timeout=30, verify=False)
     r.raise_for_status()
     text = r.content.decode("ms950", errors="replace")
     df = pd.read_csv(io.StringIO(text))
@@ -199,7 +207,7 @@ def fetch_market_op_oi(date_yyyymmdd: str):
         "queryEndDate": f"{y}/{m}/{d}",
         "MarketCode": "0",
     }
-    r = requests.post(OPT_DAILY_URL, data=form, headers=HEADERS, timeout=30, verify=False)
+    r = _SESSION.post(OPT_DAILY_URL, data=form, headers=HEADERS, timeout=30, verify=False)
     r.raise_for_status()
     df = pd.read_csv(io.StringIO(r.content.decode("ms950", errors="replace")), index_col=False)
     df.columns = [c.strip() for c in df.columns]
@@ -249,7 +257,7 @@ def _fetch_per_month_oi(date_yyyymmdd: str, commodity_id: str):
         "queryEndDate": f"{y}/{m}/{d}",
         "MarketCode": "0",
     }
-    r = requests.post(TX_DAILY_URL, data=form, headers=HEADERS, timeout=30, verify=False)
+    r = _SESSION.post(TX_DAILY_URL, data=form, headers=HEADERS, timeout=30, verify=False)
     r.raise_for_status()
     text = r.content.decode("ms950", errors="replace")
     # CSV 資料行尾多一個逗號，欄位數比 header 多 1 → 必須 index_col=False 避免 pandas 把首欄誤當 index。
@@ -302,7 +310,7 @@ def fetch_pcr(date_yyyymmdd: str):
     """臺指選擇權 Put/Call Ratio — 成交量比與未平倉量比 (%)。"""
     y, m, d = date_yyyymmdd[:4], date_yyyymmdd[4:6], date_yyyymmdd[6:8]
     form = {"queryStartDate": f"{y}/{m}/{d}", "queryEndDate": f"{y}/{m}/{d}"}
-    r = requests.post(PCR_URL, data=form, headers=HEADERS, timeout=30, verify=False)
+    r = _SESSION.post(PCR_URL, data=form, headers=HEADERS, timeout=30, verify=False)
     r.raise_for_status()
     text = r.content.decode("ms950", errors="replace")
     df = pd.read_csv(io.StringIO(text), index_col=False)

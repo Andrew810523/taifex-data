@@ -21,6 +21,7 @@
 ├── excel_writer.py         # Excel 寫入 (保留樣式、僅 upsert 指定日期)
 ├── export_json.py          # xlsx → JSON
 ├── trading_day.py          # 交易日判斷 + 假日清單
+├── strategy_lab.py         # 籌碼策略批次回測 (具名規則 + 全組合掃描)
 ├── requirements.txt        # Python 依賴
 └── 籌碼資料.xlsx           # 主要資料檔 (commit 進 repo)
 ```
@@ -36,6 +37,9 @@ python scraper.py 20260527
 
 # 重新匯出 JSON (xlsx 沒變時手動跑)
 python export_json.py
+
+# 回測籌碼策略 (約 1 秒；新規則加在 named_rules())
+python strategy_lab.py
 ```
 
 ## 部署到 GitHub Actions
@@ -86,7 +90,7 @@ GitHub repo 頁面 → Actions tab → 它會自動偵測 `.github/workflows/scr
 | 15:15 | 第一輪：TAIFEX 期貨/選擇權/三大法人、加權指數已出，但**融資融券尚未公告** |
 | 21:30 | 第二輪：補齊融資融券 (TWSE 信用交易 ~17:00 出)、確認所有資料完整 |
 
-GitHub Actions cron 可能延遲 5-15 分鐘，這是正常的。
+GitHub Actions cron 可能延遲數小時甚至跨日。未指定日期時，會抓「最近一個 15:00 後資料已公布的交易日」，所以延遲到隔天凌晨或週末才跑也不會漏。
 
 ## 假日清單維護
 
